@@ -1,0 +1,1353 @@
+<!--
+    WEEKLY META ADS OPTIMIZATION REPORT TEMPLATE — KOVA COMMERCE DESIGN SYSTEM
+    ==================================================================
+    Placeholder Convention:
+    - {{PLACEHOLDER_NAME}} = single value replacement (e.g. Hyde &amp; Hare)
+    - {{..._CLASS}} = CSS class name (e.g. "up", "down", "neutral", "high", "medium", "low")
+    - REPEAT blocks: <!-- {{REPEAT:BLOCK_NAME}} -- > ... <!-- {{/REPEAT:BLOCK_NAME}} -- >
+      Repeat the enclosed HTML for each item in the data set.
+    - IF blocks: <!-- {{IF:CONDITION}} -- > ... <!-- {{/IF:CONDITION}} -- >
+      Conditionally include the enclosed HTML.
+
+    Design System: Kova Commerce (obsidian/carbon alternating, Montserrat font, Azure #0E86F5 accent)
+    All CSS is self-contained except Google Fonts and Font Awesome CDN links.
+    No data leaves this machine. Report is generated and stored locally only.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Meta Ads Optimization — Hyde &amp; Hare — June 6 – June 12, 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --azure: #0E86F5;
+            --cyan: #22D3EE;
+            --emerald: #34D399;
+            --obsidian: #131316;
+            --carbon: #1A1A1F;
+            --graphite: #262630;
+            --divider: #2A2A30;
+            --text-primary: #EAEAEA;
+            --text-secondary: #888888;
+            --text-muted: #555555;
+            --azure-bg: rgba(14,134,245,0.12);
+            --cyan-bg: rgba(34,211,238,0.12);
+            --emerald-bg: rgba(52,211,153,0.12);
+            --muted-bg: rgba(136,136,136,0.10);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            background: var(--obsidian);
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* === HERO === */
+        .hero {
+            min-height: 100vh;
+            background: var(--obsidian);
+            padding: 80px 80px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .hero .geo { position: absolute; right: -120px; bottom: -120px; width: 500px; height: 500px; border: 2px solid rgba(14,134,245,0.08); border-radius: 50%; }
+        .hero .geo2 { position: absolute; right: -40px; bottom: -40px; width: 340px; height: 340px; border: 2px solid rgba(14,134,245,0.05); border-radius: 50%; }
+        .brand-tag {
+            font-size: 13px; color: var(--azure); text-transform: uppercase; letter-spacing: 3px;
+            border: 1px solid var(--azure); padding: 8px 20px; border-radius: 20px;
+            display: inline-block; margin-bottom: 32px; font-weight: 600;
+        }
+        .hero h1 { font-size: 64px; font-weight: 800; color: white; line-height: 1.08; max-width: 900px; margin-bottom: 24px; letter-spacing: 0.02em; }
+        .hero h1 span { color: var(--azure); }
+        .hero .subtitle { font-size: 22px; color: var(--text-secondary); font-weight: 400; border-left: 4px solid var(--azure); padding-left: 30px; max-width: 600px; margin-bottom: 40px; }
+        .hero .meta { display: flex; gap: 24px; flex-wrap: wrap; font-size: 13px; color: rgba(255,255,255,0.45); }
+        .hero .meta span { color: rgba(255,255,255,0.85); }
+        .hero .meta .sep { color: rgba(255,255,255,0.2); }
+        .hero .kc-monogram {
+            position: absolute; top: 40px; right: 60px;
+            width: 48px; height: 48px; border-radius: 9px;
+            background: #0D0D14; border: 1px solid rgba(34,211,238,0.10);
+            display: flex; align-items: center; justify-content: center;
+            font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 21px;
+            background: linear-gradient(135deg, var(--azure), var(--cyan));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* === SECTION DIVIDER === */
+        .section-divider { height: 4px; background: linear-gradient(90deg, var(--azure) 0%, transparent 100%); }
+
+        /* === OBSIDIAN SECTION === */
+        .section-dark {
+            background: var(--obsidian);
+            padding: 80px 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* === CARBON SECTION === */
+        .section-light {
+            background: var(--carbon);
+            padding: 80px 80px;
+        }
+
+        /* === SECTION HEADERS === */
+        .page-title { font-size: 14px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 3px; font-weight: 600; margin-bottom: 12px; }
+        .section-light .page-title { color: var(--text-muted); }
+        .headline-highlight-dark h2 { font-size: 40px; font-weight: 800; color: white; margin-bottom: 12px; letter-spacing: 0.04em; }
+        .headline-highlight-dark h2 span { color: var(--azure); }
+        .headline-highlight { display: inline-block; border-bottom: 3px solid var(--azure); padding-bottom: 6px; margin-bottom: 36px; }
+        .headline-highlight h2 { font-size: 32px; font-weight: 800; color: var(--text-primary); margin: 0; letter-spacing: 0.04em; }
+        .section-intro-dark { font-size: 17px; color: var(--text-secondary); margin-bottom: 36px; max-width: 700px; }
+        .section-intro-light { font-size: 17px; color: var(--text-secondary); margin-bottom: 36px; max-width: 700px; }
+
+        /* === KPI CARDS === */
+        .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-bottom: 24px; }
+        .kpi-grid-secondary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 48px; }
+        .kpi-card {
+            background: var(--graphite);
+            border-top: 5px solid var(--azure);
+            padding: 28px 24px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .section-light .kpi-card { background: var(--divider); }
+        .kpi-value { font-size: 36px; font-weight: 800; color: var(--azure); line-height: 1.1; }
+        .kpi-label { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; color: var(--text-muted); font-weight: 600; margin-top: 6px; }
+        .kpi-change { font-size: 14px; font-weight: 600; margin-top: 8px; }
+        .kpi-change.up { color: var(--emerald); }
+        .kpi-change.down { color: var(--text-secondary); }
+        .kpi-change.neutral { color: var(--text-muted); }
+
+        /* === SUMMARY CARDS === */
+        .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 48px; }
+        .summary-card { padding: 28px; border-radius: 8px; }
+        .summary-card.improved { background: var(--graphite); border-top: 5px solid var(--emerald); }
+        .summary-card.worsened { background: var(--graphite); border-top: 5px solid var(--text-secondary); }
+        .section-light .summary-card.improved { background: var(--divider); }
+        .section-light .summary-card.worsened { background: var(--divider); }
+        .summary-card h4 { font-size: 14px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 16px; }
+        .summary-card.improved h4 { color: var(--emerald); }
+        .summary-card.worsened h4 { color: var(--text-secondary); }
+        .summary-card ul { list-style: none; padding: 0; }
+        .summary-card li { font-size: 14px; color: var(--text-secondary); padding: 6px 0 6px 20px; position: relative; border-bottom: 1px solid var(--divider); }
+        .summary-card li:last-child { border-bottom: none; }
+        .summary-card.improved li::before { content: '+'; position: absolute; left: 0; color: var(--emerald); font-weight: 700; }
+        .summary-card.worsened li::before { content: '\2212'; position: absolute; left: 0; color: var(--text-secondary); font-weight: 700; }
+
+        /* === TABLES === */
+        .qt-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 16px 0 24px; }
+        .qt-table th {
+            background: var(--obsidian); color: var(--azure); text-transform: uppercase; letter-spacing: 1.5px;
+            font-size: 12px; font-weight: 600; padding: 14px 18px; border-bottom: 2px solid var(--azure); text-align: left;
+        }
+        .qt-table td { padding: 14px 18px; border-bottom: 1px solid var(--divider); color: var(--text-secondary); vertical-align: top; }
+        .qt-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+        .qt-table td strong { color: var(--azure); }
+        .qt-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+        .qt-table td.ctr, .qt-table th.ctr { text-align: center; }
+
+        .section-light .qt-table th { background: var(--carbon); }
+        .section-light .qt-table td { border-bottom-color: var(--graphite); color: var(--text-secondary); }
+        .section-light .qt-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+        .section-light .qt-table td strong { color: var(--azure); }
+
+        /* === TAGS === */
+        .tag {
+            display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 1px; padding: 3px 10px; border-radius: 3px;
+        }
+        .tag-green { background: var(--emerald-bg); color: var(--emerald); }
+        .tag-red { background: var(--muted-bg); color: var(--text-secondary); }
+        .tag-amber { background: var(--cyan-bg); color: var(--cyan); }
+        .tag-blue { background: var(--azure-bg); color: var(--azure); }
+
+        /* === LEVEL BADGES === */
+        .tag-campaign { background: var(--azure-bg); color: var(--azure); }
+        .tag-adset { background: var(--cyan-bg); color: var(--cyan); }
+        .tag-ad { background: var(--muted-bg); color: var(--text-secondary); }
+
+        /* === SATURATION CELL HIGHLIGHTING === */
+        td.sat-warn { color: var(--cyan); font-weight: 600; }
+        td.sat-danger { color: var(--azure); font-weight: 600; }
+
+        /* === WIN CARDS === */
+        .win-card {
+            display: flex; gap: 16px; padding: 20px 24px;
+            background: rgba(52,211,153,0.06); border-left: 4px solid var(--emerald);
+            margin-bottom: 12px; border-radius: 6px;
+        }
+        .win-icon { font-size: 22px; color: var(--emerald); flex-shrink: 0; }
+        .win-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; }
+        .win-detail { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
+        .win-detail strong { color: var(--azure); }
+
+        /* === CHANGE GROUPS === */
+        .change-group { border: 1px solid var(--graphite); margin-bottom: 10px; overflow: hidden; border-radius: 6px; }
+        .change-group summary {
+            font-size: 14px; font-weight: 600; padding: 14px 20px; cursor: pointer;
+            background: var(--graphite); color: var(--text-primary); list-style: none; display: flex; align-items: center; gap: 10px;
+        }
+        .change-group summary::-webkit-details-marker { display: none; }
+        .change-group summary::before { content: '\25B8'; font-size: 10px; color: var(--azure); transition: transform 0.15s; display: inline-block; }
+        .change-group[open] summary::before { transform: rotate(90deg); }
+        .change-group[open] summary { border-bottom: 1px solid var(--divider); }
+        .change-count { font-size: 11px; font-weight: 600; background: var(--azure); color: white; padding: 2px 8px; border-radius: 10px; margin-left: auto; }
+        .change-list { padding: 0; }
+        .change-row { display: grid; grid-template-columns: 80px 1fr; gap: 10px; padding: 10px 20px; border-bottom: 1px solid var(--divider); font-size: 14px; color: var(--text-secondary); }
+        .change-row:last-child { border-bottom: none; }
+        .change-date { font-size: 13px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+        .change-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+        .section-light .change-group { border-color: var(--graphite); }
+        .section-light .change-group summary { background: var(--divider); color: var(--text-primary); }
+        .section-light .change-group summary::before { color: var(--azure); }
+        .section-light .change-count { background: var(--azure); color: white; }
+        .section-light .change-row { border-bottom-color: var(--graphite); color: var(--text-secondary); }
+
+        /* === PROBLEM CARDS === */
+        .problem-card { padding: 20px 24px; margin-bottom: 12px; border-left: 5px solid; border-radius: 6px; }
+        .problem-card.high { background: var(--azure-bg); border-color: var(--azure); }
+        .problem-card.medium { background: var(--cyan-bg); border-color: var(--cyan); }
+        .problem-card.low { background: var(--muted-bg); border-color: var(--text-muted); }
+        .problem-severity { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 4px; }
+        .problem-card.high .problem-severity { color: var(--azure); }
+        .problem-card.medium .problem-severity { color: var(--cyan); }
+        .problem-card.low .problem-severity { color: var(--text-muted); }
+        .problem-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+        .problem-detail { font-size: 14px; color: var(--text-secondary); }
+        .problem-detail strong { color: var(--azure); }
+
+        /* === RECOMMENDATION CARDS === */
+        .rec-card { display: grid; grid-template-columns: 56px 1fr; gap: 0; border: 1px solid var(--graphite); overflow: hidden; margin-bottom: 12px; border-radius: 6px; }
+        .rec-priority {
+            display: flex; align-items: center; justify-content: center;
+            font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+            color: white; writing-mode: vertical-lr; text-orientation: mixed; transform: rotate(180deg);
+        }
+        .rec-priority.high { background: var(--azure); }
+        .rec-priority.medium { background: var(--cyan); }
+        .rec-priority.low { background: var(--text-muted); }
+        .rec-body { padding: 16px 20px; background: var(--graphite); }
+        .rec-type { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 4px; }
+        .rec-type.offensive { color: var(--emerald); }
+        .rec-type.defensive { color: var(--text-secondary); }
+        .rec-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+        .rec-detail { font-size: 14px; color: var(--text-secondary); margin-bottom: 6px; }
+        .rec-detail strong { color: var(--azure); }
+        .rec-impact { font-size: 13px; color: var(--text-muted); font-style: italic; }
+        .section-light .rec-card { border-color: var(--graphite); }
+        .section-light .rec-body { background: var(--divider); }
+
+        /* === SUB-HEADER === */
+        .sub-header { font-size: 22px; font-weight: 700; color: var(--text-primary); margin: 36px 0 16px 0; padding-bottom: 8px; border-bottom: 2px solid var(--azure); display: inline-block; }
+
+        /* === HIGHLIGHT === */
+        .hl { background: rgba(14,134,245,0.15); padding: 1px 5px; font-weight: 600; color: var(--azure); border-radius: 2px; }
+
+        /* === MATCH BADGE === */
+        .match-badge { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 3px; background: var(--graphite); color: var(--text-secondary); }
+
+        /* === GEO ACCENT === */
+        .geo-accent { position: absolute; border: 2px solid rgba(14,134,245,0.06); border-radius: 50%; }
+
+        /* === TOC === */
+        .toc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 40px; margin-top: 20px; }
+        .toc-item { display: flex; align-items: center; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--divider); font-size: 15px; color: var(--text-secondary); text-decoration: none; }
+        .toc-item:hover { color: var(--azure); }
+        .toc-num { color: var(--azure); font-weight: 700; font-size: 14px; min-width: 28px; }
+
+        /* === FUNNEL DIRECTION INDICATORS === */
+        .funnel-up { color: var(--emerald); font-weight: 600; }
+        .funnel-down { color: var(--text-secondary); font-weight: 600; }
+        .funnel-flat { color: var(--text-muted); }
+
+        /* === FOOTER === */
+        .footer {
+            padding: 32px 80px; background: var(--obsidian); border-top: 2px solid var(--divider);
+            font-size: 13px; color: var(--text-muted); display: flex; justify-content: space-between; align-items: center;
+        }
+        .footer .azure-mark { color: var(--azure); font-weight: 600; }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 900px) {
+            .hero { padding: 60px 30px; }
+            .hero h1 { font-size: 36px; }
+            .section-dark, .section-light { padding: 50px 30px; }
+            .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+            .kpi-grid-secondary { grid-template-columns: 1fr; }
+            .summary-grid { grid-template-columns: 1fr; }
+            .toc-grid { grid-template-columns: 1fr; }
+            .rec-card { grid-template-columns: 1fr; }
+            .rec-priority { writing-mode: horizontal-tb; transform: none; padding: 8px 16px; }
+            .footer { padding: 32px 30px; flex-direction: column; gap: 8px; text-align: center; }
+        }
+
+        @media print {
+            body { background: #131316; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .hero { min-height: auto; }
+            .card { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===================== HERO ===================== -->
+    <div class="hero">
+        <div class="geo"></div>
+        <div class="geo2"></div>
+        <div class="kc-monogram">KC</div>
+        <div class="brand-tag">Weekly Optimization</div>
+        <h1>Hyde &amp; Hare<br><span>Performance Report</span></h1>
+        <div class="subtitle">June 6 – June 12, 2026</div>
+        <div class="meta">
+            <span>Account: act_104737210123961</span><span class="sep">|</span>
+            <span>Target ROAS: 5.0x</span><span class="sep">|</span>
+            <span>Attribution: 1-day view, 7-day click</span><span class="sep">|</span>
+            <span>Run Type: Weekly Optimization</span>
+        </div>
+    </div>
+
+    <!-- ===================== SECTION DIVIDER ===================== -->
+    <div class="section-divider"></div>
+
+    <!-- ===================== TOC (Obsidian) ===================== -->
+    <div class="section-dark" style="padding-bottom:48px;">
+        <div class="page-title">Contents</div>
+        <div class="headline-highlight-dark"><h2>Report <span>Overview</span></h2></div>
+        <div class="toc-grid">
+            <a class="toc-item" href="#s1"><span class="toc-num">01</span> Performance Summary</a>
+            <a class="toc-item" href="#s5"><span class="toc-num">05</span> Recommended Actions</a>
+            <a class="toc-item" href="#s2"><span class="toc-num">02</span> Wins &amp; What's Working</a>
+            <a class="toc-item" href="#s6"><span class="toc-num">06</span> Exact Change Recommendations</a>
+            <a class="toc-item" href="#s3"><span class="toc-num">03</span> Account Changes</a>
+            <a class="toc-item" href="#s7"><span class="toc-num">07</span> Creative &amp; Funnel Deep Dive</a>
+            <a class="toc-item" href="#s4"><span class="toc-num">04</span> Problems Identified</a>
+            <a class="toc-item" href="#" style="visibility:hidden;"></a>
+        </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 1: PERFORMANCE SUMMARY (Obsidian) ===================== -->
+    <div class="section-dark" id="s1">
+        <div class="geo-accent" style="right:-100px;top:-100px;width:400px;height:400px;"></div>
+        <div class="page-title">Section 01</div>
+        <div class="headline-highlight-dark"><h2>Performance <span>Summary</span></h2></div>
+        <div class="section-intro-dark">Key metrics for the trailing 7 days compared to the prior period, using 1-day view, 7-day click attribution.</div>
+
+        <!-- Primary KPI Cards -->
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-value">£1,405.71</div>
+                <div class="kpi-label">Spend</div>
+                <div class="kpi-change neutral">+12.5% WoW</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">44</div>
+                <div class="kpi-label">Purchases</div>
+                <div class="kpi-change up">+22.2% WoW</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">£7,434.45</div>
+                <div class="kpi-label">Purchase Value</div>
+                <div class="kpi-change up">+9.1% WoW</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">5.29x</div>
+                <div class="kpi-label">ROAS</div>
+                <div class="kpi-change down">-3.0% WoW</div>
+            </div>
+        </div>
+
+        <!-- Secondary KPI Cards -->
+        <div class="kpi-grid-secondary">
+            <div class="kpi-card">
+                <div class="kpi-value">£16.20</div>
+                <div class="kpi-label">CPM</div>
+                <div class="kpi-change down">+1.4% WoW</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">2.46</div>
+                <div class="kpi-label">Frequency</div>
+                <div class="kpi-change up">-7.0% WoW</div>
+            </div>
+        </div>
+
+        <!-- Improved / Needs Attention -->
+        <div class="summary-grid">
+            <div class="summary-card improved">
+                <h4><i class="fas fa-arrow-up" style="margin-right:8px;"></i>Improved</h4>
+                <ul>
+                    
+                    <li>Purchases +22% WoW (36 → 44)</li>
+                    
+                    <li>Link CTR +28% WoW (1.78% → 2.29%)</li>
+                    
+                    <li>Reach +19% WoW (29.6k → 35.4k) with frequency easing to 2.46</li>
+                    
+                    <li>CPA −8% WoW to £31.95</li>
+                    
+                    <li>Testing 11/3 ROAS +99% WoW (3.32x → 6.59x), 10 purchases</li>
+                    
+                    <li>Remarketing Interiors ROAS nearly doubled (1.15x → 2.27x)</li>
+                    
+                </ul>
+            </div>
+            <div class="summary-card worsened">
+                <h4><i class="fas fa-arrow-down" style="margin-right:8px;"></i>Needs Attention</h4>
+                <ul>
+                    
+                    <li>GWP Cushion ROAS −39% WoW (5.45x → 3.34x) on +48% spend</li>
+                    
+                    <li>Account ROAS −3% vs the matured prior week (5.45x → 5.29x)</li>
+                    
+                    <li>Funnel ATC rate −12% WoW (15.3% → 13.5%)</li>
+                    
+                    <li>DPA Remarketing delivery collapsed (£65–71/wk historically → £2.72)</li>
+                    
+                    <li>Ad 221 (former winner) conversions −63% (8 → 3)</li>
+                    
+                </ul>
+            </div>
+        </div>
+
+        <!-- Top Campaigns Table -->
+        <div class="sub-header">Top Campaigns by Spend</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Campaign</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">Value</th>
+                    <th class="ctr">ROAS</th>
+                    <th>vs Target</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Cold/Warm/Hot | Purchases | Evergreen</td>
+                    <td class="num ctr">£525.68</td>
+                    <td class="num ctr">20</td>
+                    <td class="num ctr">£3,194</td>
+                    <td class="num ctr">6.08x</td>
+                    <td><span class="tag tag-green">Above</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Sales | GWP Cushion | 15/5/26</td>
+                    <td class="num ctr">£415.65</td>
+                    <td class="num ctr">8</td>
+                    <td class="num ctr">£1,387</td>
+                    <td class="num ctr">3.34x</td>
+                    <td><span class="tag tag-red">Below</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Sales | Cold & Warm | Test 14/4/26</td>
+                    <td class="num ctr">£206.47</td>
+                    <td class="num ctr">4</td>
+                    <td class="num ctr">£1,306</td>
+                    <td class="num ctr">6.33x</td>
+                    <td><span class="tag tag-green">Above</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Purchases | Testing 11/3</td>
+                    <td class="num ctr">£185.07</td>
+                    <td class="num ctr">10</td>
+                    <td class="num ctr">£1,220</td>
+                    <td class="num ctr">6.59x</td>
+                    <td><span class="tag tag-green">Above</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Warm | Sales | Remarketing</td>
+                    <td class="num ctr">£70.12</td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">£159</td>
+                    <td class="num ctr">2.27x</td>
+                    <td><span class="tag tag-red">Below</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Warm | Sales | Remarketing | DPA</td>
+                    <td class="num ctr">£2.72</td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">£169</td>
+                    <td class="num ctr">62.13x</td>
+                    <td><span class="tag tag-green">Above</span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Underperforming Campaigns -->
+        <div class="sub-header">Underperforming Campaigns (below 5.0x ROAS target)</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin:8px 0 16px; font-size:12px; color:var(--text-muted);">
+            <div><span class="tag tag-red">Pause</span> Zero purchases, consistent</div>
+            <div><span class="tag tag-amber">Declining</span> Was at/near target, now worsening</div>
+            <div><span class="tag tag-amber">Investigate</span> High spend, well above target</div>
+            <div><span class="tag tag-amber">Evaluate</span> Some purchases but above target</div>
+            <div><span class="tag tag-blue">Monitor</span> Low spend, watch for now</div>
+        </div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Campaign</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">ROAS (Prev)</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Cold & Warm | Sales | GWP Cushion | 15/5/26</td>
+                    <td class="num ctr">£415.65</td>
+                    <td class="num ctr">8</td>
+                    <td class="num ctr">5.45x</td>
+                    <td><span class="tag tag-amber">Declining</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Warm | Sales | Remarketing</td>
+                    <td class="num ctr">£70.12</td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">1.15x</td>
+                    <td><span class="tag tag-blue">Monitor</span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Frequency & Saturation Alerts -->
+        <div class="sub-header">Frequency &amp; Saturation Alerts</div>
+        <p class="section-intro-dark" style="margin-bottom:16px;">All campaigns within normal frequency and saturation ranges this week. Account frequency eased to 2.46 (from 2.64), and no campaign or ad set exceeded its configured frequency or saturation threshold (prospecting 3.0 / remarketing 5.0 / DPA 6.0).</p>
+
+        
+        <p style="color: var(--text-muted); font-style: italic; font-size: 14px;">All campaigns within normal frequency and saturation ranges this week.</p>
+        
+
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 2: WINS (Carbon) ===================== -->
+    <div class="section-light" id="s2">
+        <div class="page-title">Section 02</div>
+        <div class="headline-highlight"><h2>Wins &amp; What's Working</h2></div>
+        <div class="section-intro-light">A stable, scaling week: the account held above its 5.0x ROAS target while increasing spend 12.5% and improving nearly every leading indicator. The prospecting core is steady, a test campaign surged, and a fresh Cushion creative batch is already producing.</div>
+
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Account above target on scaled spend — 5.29x ROAS on £1,405.71 (+12.5% WoW)</div>
+                <div class="win-detail">44 purchases (+22% WoW) worth £7,434.45; CPA fell 8% to £31.95. Scaling without sacrificing efficiency.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Evergreen core steady — 6.08x on £525.68</div>
+                <div class="win-detail">20 purchases, £3,193.50 value, frequency eased to 1.87. The reliable engine of the account with reach headroom remaining.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Testing 11/3 surged — 6.59x ROAS (+99% WoW)</div>
+                <div class="win-detail">10 purchases vs 2 the prior week on £185.07, at a low 1.32 frequency — unsaturated audience with scaling headroom.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Remarketing Interiors recovering — ROAS 1.15x → 2.27x</div>
+                <div class="win-detail">Still below target but momentum is positive after several weak weeks.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Account-wide engagement up — Link CTR +28%</div>
+                <div class="win-detail">Link CTR rose to 2.29%, reach +19% to 35.4k, and frequency eased — healthier delivery across the account.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Fresh creative injected — 7 new Cushion videos (Flora batch)</div>
+                <div class="win-detail">Launched June 10. Ad 244 already at 5.21x in 3 days; seat-pad Ad 213 at 8.38x with conversions up 1 → 10. Replenishes the creative pool ahead of autumn.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Healthy frequency — no saturation alerts</div>
+                <div class="win-detail">Account frequency 2.46 and every campaign below its configured threshold. No audience-fatigue flags this week.</div>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 3: ACCOUNT CHANGES (Obsidian) ===================== -->
+    <div class="section-dark" id="s3">
+        <div class="geo-accent" style="left:-80px;bottom:-80px;width:350px;height:350px;"></div>
+        <div class="page-title">Section 03</div>
+        <div class="headline-highlight-dark"><h2>Account <span>Changes</span></h2></div>
+        <div class="section-intro-dark">1 change type detected vs last week: 7 new ads launched (June 6–10) — a fresh Cushion creative batch (Flora styling videos) plus a real-testimonial UGC. No campaign additions, pauses, or budget changes detected against last week's 6 active campaigns.</div>
+
+        
+
+        
+        
+        <details class="change-group">
+            <summary>New Ads Launched <span class="change-count">7</span></summary>
+            <div class="change-list">
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-10</div>
+                    <div><strong>Ad 243 | Video</strong>
+                        <div class="change-meta">New active ad — Cushion creative batch</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-10</div>
+                    <div><strong>Ad 245 | Video</strong>
+                        <div class="change-meta">New active ad — Cushion creative batch</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-10</div>
+                    <div><strong>Ad 242 | Video</strong>
+                        <div class="change-meta">New active ad — Cushion creative batch</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-10</div>
+                    <div><strong>Ad 247 | Video</strong>
+                        <div class="change-meta">New active ad — Cushion creative batch</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-10</div>
+                    <div><strong>Ad 246 | Video</strong>
+                        <div class="change-meta">New active ad — Cushion creative batch</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-10</div>
+                    <div><strong>Ad 244 | Video</strong>
+                        <div class="change-meta">New active ad — Cushion creative batch</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-06</div>
+                    <div><strong>Ad 236 | Video</strong>
+                        <div class="change-meta">New active ad — Cushion creative batch</div>
+                    </div>
+                </div>
+                
+            </div>
+        </details>
+        
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 4: PROBLEMS (Carbon) ===================== -->
+    <div class="section-light" id="s4">
+        <div class="page-title">Section 04</div>
+        <div class="headline-highlight"><h2>Problems Identified</h2></div>
+        <div class="section-intro-light">Seven issues warrant attention this week. The headline problem is the GWP Cushion campaign scaling into weaker efficiency; the rest are persistent (remarketing, ATC funnel leak) or housekeeping (legacy creative, a fatiguing winner).</div>
+
+        
+        <div class="problem-card high">
+            <div class="problem-severity">HIGH</div>
+            <div class="problem-title">GWP Cushion overfunded into declining efficiency</div>
+            <div class="problem-detail">Spend scaled +48% WoW to £415.65 but ROAS fell −39% to 3.34x (below 5.0x target) and purchases stayed flat at 8. CPM is elevated at £20.31. It is now the second-largest spender at the weakest ROAS.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">MEDIUM</div>
+            <div class="problem-title">Remarketing Interiors chronically below target</div>
+            <div class="problem-detail">2.27x this week — improved from 1.15x but below the 5.0x target for 5+ consecutive weeks, on just 1 purchase from £70.12. A persistent low-spend drag.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">MEDIUM</div>
+            <div class="problem-title">DPA Remarketing delivery has collapsed</div>
+            <div class="problem-detail">The DPA campaign spent just £2.72 (vs £65–71/wk historically), reaching only 79 users. A historically strong 7–13x channel has effectively gone dark; its lead ad (Ad 53) shows CTR down −89%.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">MEDIUM</div>
+            <div class="problem-title">Funnel add-to-cart rate eroding</div>
+            <div class="problem-detail">ATC rate fell to 13.5% from 15.3% WoW (and 13.75% at baseline) — the recurring funnel soft spot. Link CTR (+28%) and LP-view rate (96%) are healthy, so the leak is on-site (product page / GWP offer), not in the ads.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">MEDIUM</div>
+            <div class="problem-title">Ad 221 (former winner) is fatiguing</div>
+            <div class="problem-detail">The Cream Bestseller video shows ROAS −38%, conversions −63% (8 → 3) and CPM +35% over 11 days. The lead creative of a historically top cluster is decaying.</div>
+        </div>
+        
+        <div class="problem-card low">
+            <div class="problem-severity">LOW</div>
+            <div class="problem-title">Legacy zero-ROAS ads draining budget</div>
+            <div class="problem-detail">Ad 210 (£23.54, 0 purchases, 93d), Ad 189 (£15.11, 0 purchases, 203d) and Ad 1 (£64.40, 2.47x, 631d) together spend ~£100/wk at minimal return.</div>
+        </div>
+        
+        <div class="problem-card low">
+            <div class="problem-severity">LOW</div>
+            <div class="problem-title">Ad 236 cushion testimonial underdelivering at scale</div>
+            <div class="problem-detail">£145.83 at 3.83x (ROAS −60% WoW) — below target as it scaled within the GWP Cushion campaign.</div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 5: RECOMMENDATIONS (Obsidian) ===================== -->
+    <div class="section-dark" id="s5">
+        <div class="geo-accent" style="right:-60px;top:40px;width:300px;height:300px;"></div>
+        <div class="page-title">Section 05</div>
+        <div class="headline-highlight-dark"><h2>Recommended <span>Actions</span></h2></div>
+        <div class="section-intro-dark">Three offensive moves to press the wins (scale the steady core and the surging test, nurture the new Flora batch) and six defensive moves led by reining in GWP Cushion spend, reviving DPA delivery, and fixing the ATC leak.</div>
+
+        <div class="sub-header">Scale Wins (Offensive)</div>
+
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">Scale Evergreen modestly</div>
+                <div class="rec-detail">Core is holding 6.08x at a healthy 1.87 frequency with reach headroom; test a measured +10–15% budget increase (≈£75 → £85/day).</div>
+                <div class="rec-impact">Incremental profitable volume from the most reliable campaign.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">Lean into Testing 11/3</div>
+                <div class="rec-detail">6.59x (+99% WoW) at a low 1.32 frequency signals an unsaturated audience; shift a small budget increase here (≈£25 → £35/day).</div>
+                <div class="rec-impact">Capture momentum before frequency builds.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority low">LOW</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">Nurture the new Flora cushion batch</div>
+                <div class="rec-detail">Ad 244 (5.21x in 3d) and seat-pad Ad 213 (8.38x, conv 1 → 10) are early winners; give the batch runway and prioritise the top 2–3 for future spend.</div>
+                <div class="rec-impact">Refreshes the creative pool ahead of the autumn season.</div>
+            </div>
+        </div>
+        
+
+        <div class="sub-header">Fix Problems (Defensive)</div>
+
+        
+        <div class="rec-card">
+            <div class="rec-priority high">HIGH</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Reduce / hold GWP Cushion budget</div>
+                <div class="rec-detail">Pull daily budget back toward its prior efficient level (≈£60 → £40/day) until ROAS recovers above target; the +48% scale added zero purchases.</div>
+                <div class="rec-impact">Recovers efficiency on £400+/wk of the weakest-ROAS spend.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Investigate DPA Remarketing delivery</div>
+                <div class="rec-detail">Check the CBO allocation and audience size — the campaign is effectively dark at £2.72/wk. Confirm the catalogue/feed and retargeting window are intact.</div>
+                <div class="rec-impact">Re-opens a historically 7–13x bottom-funnel channel.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Diagnose the ATC-rate leak</div>
+                <div class="rec-detail">Review the cushion / GWP product pages and the £150 GWP-threshold messaging; ATC rate has slipped ~3 points off baseline while upstream metrics are healthy.</div>
+                <div class="rec-impact">Lifts CVR across all campaigns and channels, not just paid.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Refresh Ad 221’s creative line</div>
+                <div class="rec-detail">Queue a successor for the Cream Bestseller cluster before it fully fatigues (ROAS −38%, conv −63%).</div>
+                <div class="rec-impact">Protects a historically top creative line.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Hold/evaluate Remarketing Interiors</div>
+                <div class="rec-detail">If it stays sub-3x another week, consolidate its audience into the DPA remarketing campaign rather than running a separate static remarketing line.</div>
+                <div class="rec-impact">Stops a chronic low-spend drag and concentrates retargeting budget.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority low">LOW</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Pause zero-ROAS legacy ads</div>
+                <div class="rec-detail">Pause Ad 210, Ad 189 and Ad 1 — long-running creatives generating little or no return.</div>
+                <div class="rec-impact">Reclaims ~£100/wk for testing budget.</div>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 6: EXACT CHANGES (Carbon) ===================== -->
+    <div class="section-light" id="s6">
+        <div class="page-title">Section 06</div>
+        <div class="headline-highlight"><h2>Exact Change Recommendations</h2></div>
+        <div class="section-intro-light">Specific, actionable changes ready to implement in Meta Ads Manager.</div>
+
+        
+        <div class="sub-header">Ads to Pause</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Name</th>
+                    <th>Ad Set</th>
+                    <th class="ctr">CTR (7d)</th>
+                    <th class="ctr">Frequency</th>
+                    <th class="ctr">Fatigue Status</th>
+                    <th class="ctr">Spend (7d)</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Ad 210 | Padded Sheepskin Seat Pads | Natural Comfort</strong></td>
+                    <td>Evergreen — Broad</td>
+                    <td class="num ctr">3.28%</td>
+                    <td class="num ctr">1.87</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£23.54</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 1 | UGC Video with voiceover | H-Free</strong></td>
+                    <td>Evergreen — Broad</td>
+                    <td class="num ctr">2.44%</td>
+                    <td class="num ctr">1.87</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£64.40</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 189 | Hygge brand video hook 5</strong></td>
+                    <td>Evergreen — Broad</td>
+                    <td class="num ctr">1.09%</td>
+                    <td class="num ctr">1.87</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£15.11</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+
+        
+        <div class="sub-header">Budget Adjustments</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Entity</th>
+                    <th class="ctr">Level</th>
+                    <th class="ctr">Current Budget</th>
+                    <th class="ctr">Recommended Budget</th>
+                    <th>Reason</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>GWP Cushion | 15/5/26</strong></td>
+                    <td class="ctr"><span class="tag tag-blue">Campaign</span></td>
+                    <td class="num ctr">£60.00/day</td>
+                    <td class="num ctr">£40.00/day</td>
+                    <td>ROAS fell to 3.34x on +48% scale with no added purchases — revert toward prior efficient level.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold/Warm/Hot | Evergreen</strong></td>
+                    <td class="ctr"><span class="tag tag-blue">Campaign</span></td>
+                    <td class="num ctr">£75.00/day</td>
+                    <td class="num ctr">£85.00/day</td>
+                    <td>6.08x at healthy 1.87 frequency with reach headroom — measured scale test.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Testing 11/3</strong></td>
+                    <td class="ctr"><span class="tag tag-blue">Campaign</span></td>
+                    <td class="num ctr">£25.00/day</td>
+                    <td class="num ctr">£35.00/day</td>
+                    <td>6.59x (+99% WoW) at low 1.32 frequency — unsaturated, momentum building.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+        <div class="sub-header">Audience Changes</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Set</th>
+                    <th>Current Targeting</th>
+                    <th>Recommended Change</th>
+                    <th>Reason</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Remarketing | Interiors (static)</strong></td>
+                    <td>L30D Traffic & Engagement, static remarketing</td>
+                    <td>Consolidate audience into the DPA remarketing campaign</td>
+                    <td>Chronic sub-3x; DPA auto-refreshes and historically outperforms the static line.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+        <div class="sub-header">Creative Refresh Priorities</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Set / Campaign</th>
+                    <th>Current Top Creative</th>
+                    <th class="ctr">Days Running</th>
+                    <th class="ctr">Urgency</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Evergreen — Cream Bestseller cluster</strong></td>
+                    <td>Ad 221 | Sheepskin Rugs | Cream Bestseller</td>
+                    <td class="num ctr">11</td>
+                    <td class="ctr"><span class="tag tag-amber">Medium</span></td>
+                    <td>ROAS −38%, conversions −63% — queue a successor before full fatigue.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Evergreen — legacy statics</strong></td>
+                    <td>Ad 63 | Ways to style sheepskin rugs</td>
+                    <td class="num ctr">290</td>
+                    <td class="ctr"><span class="tag tag-amber">Medium</span></td>
+                    <td>Largest single ad spend (£325) on a 290-day creative; rotate budget toward the new Flora batch.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>GWP Cushion</strong></td>
+                    <td>Ad 236 | Cushions | Real Testimonial</td>
+                    <td class="num ctr">28</td>
+                    <td class="ctr"><span class="tag tag-blue">Low</span></td>
+                    <td>3.83x at scale; test fresh cushion hooks from the Flora batch to lift campaign ROAS.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 7: CREATIVE & FUNNEL DEEP DIVE (Obsidian) ===================== -->
+    <div class="section-dark" id="s7">
+        <div class="geo-accent" style="right:-80px;bottom:-80px;width:380px;height:380px;"></div>
+        <div class="page-title">Section 07</div>
+        <div class="headline-highlight-dark"><h2>Creative &amp; Funnel <span>Deep Dive</span></h2></div>
+        <div class="section-intro-dark">Ad-level creative performance with fatigue detection and full-funnel conversion analysis.</div>
+
+        <!-- Creative Performance -->
+        <div class="sub-header">Creative Performance</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Name</th>
+                    <th>Ad Set</th>
+                    <th class="ctr">CTR (7d)</th>
+                    <th class="ctr">CTR (Prev)</th>
+                    <th class="ctr">Frequency</th>
+                    <th class="ctr">Days Running</th>
+                    <th class="ctr">Status</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">ROAS</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Ad 63 | Video</strong></td>
+                    <td>Cold/Warm/Hot | Purchases | Evergreen</td>
+                    <td class="num ctr">1.88%</td>
+                    <td class="num ctr">1.99%</td>
+                    <td class="num ctr">1.57</td>
+                    <td class="num ctr">290</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£325.49</td>
+                    <td class="num ctr">3.27x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 236 | Video</strong></td>
+                    <td>Cold & Warm | Sales | GWP Cushion | 15/5/26</td>
+                    <td class="num ctr">1.86%</td>
+                    <td class="num ctr">1.89%</td>
+                    <td class="num ctr">1.38</td>
+                    <td class="num ctr">28</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£145.83</td>
+                    <td class="num ctr">3.83x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 213 | Video</strong></td>
+                    <td>Cold & Warm | Purchases | Testing 11/3</td>
+                    <td class="num ctr">3.18%</td>
+                    <td class="num ctr">2.92%</td>
+                    <td class="num ctr">1.28</td>
+                    <td class="num ctr">93</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£145.62</td>
+                    <td class="num ctr">8.38x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 223 | Video</strong></td>
+                    <td>Sales | Cold & Warm | Test 14/4/26</td>
+                    <td class="num ctr">2.67%</td>
+                    <td class="num ctr">2.96%</td>
+                    <td class="num ctr">1.96</td>
+                    <td class="num ctr">26</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£130.49</td>
+                    <td class="num ctr">7.87x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 244 | Video</strong></td>
+                    <td>Cold & Warm | Sales | GWP Cushion | 15/5/26</td>
+                    <td class="num ctr">4.75%</td>
+                    <td class="num ctr">—</td>
+                    <td class="num ctr">1.45</td>
+                    <td class="num ctr">3</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£117.42</td>
+                    <td class="num ctr">5.21x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 221 | Video</strong></td>
+                    <td>Cold/Warm/Hot | Purchases | Evergreen</td>
+                    <td class="num ctr">2.03%</td>
+                    <td class="num ctr">1.25%</td>
+                    <td class="num ctr">1.33</td>
+                    <td class="num ctr">11</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£74.28</td>
+                    <td class="num ctr">8.97x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 228 | Video</strong></td>
+                    <td>Cold & Warm | Sales | GWP Cushion | 15/5/26</td>
+                    <td class="num ctr">2.40%</td>
+                    <td class="num ctr">0.00%</td>
+                    <td class="num ctr">1.15</td>
+                    <td class="num ctr">28</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£70.52</td>
+                    <td class="num ctr">3.08x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 1 | Video</strong></td>
+                    <td>Warm | Sales | Remarketing</td>
+                    <td class="num ctr">2.44%</td>
+                    <td class="num ctr">2.52%</td>
+                    <td class="num ctr">1.87</td>
+                    <td class="num ctr">631</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£64.40</td>
+                    <td class="num ctr">2.47x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 180 | Video</strong></td>
+                    <td>Sales | Cold & Warm | Test 14/4/26</td>
+                    <td class="num ctr">2.78%</td>
+                    <td class="num ctr">3.20%</td>
+                    <td class="num ctr">1.60</td>
+                    <td class="num ctr">53</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£43.13</td>
+                    <td class="num ctr">6.47x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 129 | Video</strong></td>
+                    <td>Cold/Warm/Hot | Purchases | Evergreen</td>
+                    <td class="num ctr">1.21%</td>
+                    <td class="num ctr">1.15%</td>
+                    <td class="num ctr">1.45</td>
+                    <td class="num ctr">290</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£28.15</td>
+                    <td class="num ctr">11.62x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 236 | Video</strong></td>
+                    <td>Cold/Warm/Hot | Purchases | Evergreen</td>
+                    <td class="num ctr">1.10%</td>
+                    <td class="num ctr">—</td>
+                    <td class="num ctr">1.30</td>
+                    <td class="num ctr">6</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£26.86</td>
+                    <td class="num ctr">8.79x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 210 | Video</strong></td>
+                    <td>Cold & Warm | Purchases | Testing 11/3</td>
+                    <td class="num ctr">3.28%</td>
+                    <td class="num ctr">2.84%</td>
+                    <td class="num ctr">1.03</td>
+                    <td class="num ctr">93</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£23.54</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 189 | Video</strong></td>
+                    <td>Cold/Warm/Hot | Purchases | Evergreen</td>
+                    <td class="num ctr">1.09%</td>
+                    <td class="num ctr">0.46%</td>
+                    <td class="num ctr">1.30</td>
+                    <td class="num ctr">203</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£15.11</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 238 | Video</strong></td>
+                    <td>Cold & Warm | Sales | GWP Cushion | 15/5/26</td>
+                    <td class="num ctr">2.53%</td>
+                    <td class="num ctr">5.63%</td>
+                    <td class="num ctr">1.23</td>
+                    <td class="num ctr">22</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£14.28</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 242 | Video</strong></td>
+                    <td>Cold & Warm | Sales | GWP Cushion | 15/5/26</td>
+                    <td class="num ctr">1.58%</td>
+                    <td class="num ctr">—</td>
+                    <td class="num ctr">1.12</td>
+                    <td class="num ctr">3</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£10.25</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Funnel Breakdown -->
+        <div class="sub-header">Funnel Breakdown</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Level</th>
+                    <th class="ctr">Impressions</th>
+                    <th class="ctr">Link Clicks</th>
+                    <th class="ctr">Link CTR</th>
+                    <th class="ctr">LP Views</th>
+                    <th class="ctr">LP View Rate</th>
+                    <th class="ctr">ATCs</th>
+                    <th class="ctr">ATC Rate</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">Purchase Rate</th>
+                    <th class="ctr">Overall CVR</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Account</strong></td>
+                    <td class="num ctr">86,797</td>
+                    <td class="num ctr">1,356</td>
+                    <td class="num ctr">1.56% <span class="up">▲23%</span></td>
+                    <td class="num ctr">1,306</td>
+                    <td class="num ctr">96.3% <span class="up">▲2%</span></td>
+                    <td class="num ctr">176</td>
+                    <td class="num ctr">13.5% <span class="down">▼12%</span></td>
+                    <td class="num ctr">44</td>
+                    <td class="num ctr">25.0% <span class="neutral">0%</span></td>
+                    <td class="num ctr">3.25% <span class="down">▼11%</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold/Warm/Hot | Purchases | Evergreen</strong></td>
+                    <td class="num ctr">44,468</td>
+                    <td class="num ctr">492</td>
+                    <td class="num ctr">1.11% <span class="up">▲31%</span></td>
+                    <td class="num ctr">473</td>
+                    <td class="num ctr">96.1% <span class="up">▲8%</span></td>
+                    <td class="num ctr">74</td>
+                    <td class="num ctr">15.6% <span class="up">▲13%</span></td>
+                    <td class="num ctr">20</td>
+                    <td class="num ctr">27.0% <span class="down">▼17%</span></td>
+                    <td class="num ctr">4.07% <span class="up">▲1%</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Sales | GWP Cushion | 15/5/26</strong></td>
+                    <td class="num ctr">20,461</td>
+                    <td class="num ctr">382</td>
+                    <td class="num ctr">1.87% <span class="up">▲29%</span></td>
+                    <td class="num ctr">381</td>
+                    <td class="num ctr">99.7% <span class="down">▼6%</span></td>
+                    <td class="num ctr">32</td>
+                    <td class="num ctr">8.4% <span class="down">▼53%</span></td>
+                    <td class="num ctr">8</td>
+                    <td class="num ctr">25.0% <span class="up">▲6%</span></td>
+                    <td class="num ctr">2.09% <span class="down">▼53%</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Sales | Cold & Warm | Test 14/4/26</strong></td>
+                    <td class="num ctr">11,678</td>
+                    <td class="num ctr">253</td>
+                    <td class="num ctr">2.17% <span class="down">▼8%</span></td>
+                    <td class="num ctr">227</td>
+                    <td class="num ctr">89.7% <span class="down">▼1%</span></td>
+                    <td class="num ctr">22</td>
+                    <td class="num ctr">9.7% <span class="down">▼54%</span></td>
+                    <td class="num ctr">4</td>
+                    <td class="num ctr">18.2% <span class="down">▼15%</span></td>
+                    <td class="num ctr">1.58% <span class="down">▼61%</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Purchases | Testing 11/3</strong></td>
+                    <td class="num ctr">6,444</td>
+                    <td class="num ctr">166</td>
+                    <td class="num ctr">2.58% <span class="up">▲16%</span></td>
+                    <td class="num ctr">158</td>
+                    <td class="num ctr">95.2% <span class="down">▼8%</span></td>
+                    <td class="num ctr">41</td>
+                    <td class="num ctr">25.9% <span class="up">▲143%</span></td>
+                    <td class="num ctr">10</td>
+                    <td class="num ctr">24.4% <span class="up">▲71%</span></td>
+                    <td class="num ctr">6.02% <span class="up">▲280%</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Warm | Sales | Remarketing</strong></td>
+                    <td class="num ctr">3,520</td>
+                    <td class="num ctr">63</td>
+                    <td class="num ctr">1.79% <span class="down">▼2%</span></td>
+                    <td class="num ctr">67</td>
+                    <td class="num ctr">106.3% <span class="up">▲12%</span></td>
+                    <td class="num ctr">5</td>
+                    <td class="num ctr">7.5% <span class="down">▼7%</span></td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">20.0% <span class="neutral">0%</span></td>
+                    <td class="num ctr">1.59% <span class="up">▲3%</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Warm | Sales | Remarketing | DPA</strong></td>
+                    <td class="num ctr">226</td>
+                    <td class="num ctr">0</td>
+                    <td class="num ctr">0.00% <span class="down">▼100%</span></td>
+                    <td class="num ctr">0</td>
+                    <td class="num ctr">0.0% <span class="down">▼100%</span></td>
+                    <td class="num ctr">2</td>
+                    <td class="num ctr">0.0% <span class="neutral"></span></td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">50.0% <span class="neutral"></span></td>
+                    <td class="num ctr">0.00% <span class="neutral"></span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <div class="footer">
+        <div>Generated by <span class="azure-mark">Kova Commerce</span> -- Weekly Meta Ads Optimizer -- 1-day view, 7-day click</div>
+        <div>Hyde &amp; Hare -- June 13, 2026</div>
+    </div>
+
+</body>
+</html>

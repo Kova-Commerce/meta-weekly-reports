@@ -1,0 +1,1849 @@
+<!--
+    WEEKLY META ADS OPTIMIZATION REPORT TEMPLATE — KOVA COMMERCE DESIGN SYSTEM
+    ==================================================================
+    Placeholder Convention:
+    - {{PLACEHOLDER_NAME}} = single value replacement (e.g. Pott Candles)
+    - {{..._CLASS}} = CSS class name (e.g. "up", "down", "neutral", "high", "medium", "low")
+    - REPEAT blocks: <!-- {{REPEAT:BLOCK_NAME}} -- > ... <!-- {{/REPEAT:BLOCK_NAME}} -- >
+      Repeat the enclosed HTML for each item in the data set.
+    - IF blocks: <!-- {{IF:CONDITION}} -- > ... <!-- {{/IF:CONDITION}} -- >
+      Conditionally include the enclosed HTML.
+
+    Design System: Kova Commerce (obsidian/carbon alternating, Montserrat font, Azure #0E86F5 accent)
+    All CSS is self-contained except Google Fonts and Font Awesome CDN links.
+    No data leaves this machine. Report is generated and stored locally only.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Meta Ads Optimization — Pott Candles — 2026-06-07 to 2026-06-13</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --azure: #0E86F5;
+            --cyan: #22D3EE;
+            --emerald: #34D399;
+            --obsidian: #131316;
+            --carbon: #1A1A1F;
+            --graphite: #262630;
+            --divider: #2A2A30;
+            --text-primary: #EAEAEA;
+            --text-secondary: #888888;
+            --text-muted: #555555;
+            --azure-bg: rgba(14,134,245,0.12);
+            --cyan-bg: rgba(34,211,238,0.12);
+            --emerald-bg: rgba(52,211,153,0.12);
+            --muted-bg: rgba(136,136,136,0.10);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            background: var(--obsidian);
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* === HERO === */
+        .hero {
+            min-height: 100vh;
+            background: var(--obsidian);
+            padding: 80px 80px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .hero .geo { position: absolute; right: -120px; bottom: -120px; width: 500px; height: 500px; border: 2px solid rgba(14,134,245,0.08); border-radius: 50%; }
+        .hero .geo2 { position: absolute; right: -40px; bottom: -40px; width: 340px; height: 340px; border: 2px solid rgba(14,134,245,0.05); border-radius: 50%; }
+        .brand-tag {
+            font-size: 13px; color: var(--azure); text-transform: uppercase; letter-spacing: 3px;
+            border: 1px solid var(--azure); padding: 8px 20px; border-radius: 20px;
+            display: inline-block; margin-bottom: 32px; font-weight: 600;
+        }
+        .hero h1 { font-size: 64px; font-weight: 800; color: white; line-height: 1.08; max-width: 900px; margin-bottom: 24px; letter-spacing: 0.02em; }
+        .hero h1 span { color: var(--azure); }
+        .hero .subtitle { font-size: 22px; color: var(--text-secondary); font-weight: 400; border-left: 4px solid var(--azure); padding-left: 30px; max-width: 600px; margin-bottom: 40px; }
+        .hero .meta { display: flex; gap: 24px; flex-wrap: wrap; font-size: 13px; color: rgba(255,255,255,0.45); }
+        .hero .meta span { color: rgba(255,255,255,0.85); }
+        .hero .meta .sep { color: rgba(255,255,255,0.2); }
+        .hero .kc-monogram {
+            position: absolute; top: 40px; right: 60px;
+            width: 48px; height: 48px; border-radius: 9px;
+            background: #0D0D14; border: 1px solid rgba(34,211,238,0.10);
+            display: flex; align-items: center; justify-content: center;
+            font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 21px;
+            background: linear-gradient(135deg, var(--azure), var(--cyan));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* === SECTION DIVIDER === */
+        .section-divider { height: 4px; background: linear-gradient(90deg, var(--azure) 0%, transparent 100%); }
+
+        /* === OBSIDIAN SECTION === */
+        .section-dark {
+            background: var(--obsidian);
+            padding: 80px 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* === CARBON SECTION === */
+        .section-light {
+            background: var(--carbon);
+            padding: 80px 80px;
+        }
+
+        /* === SECTION HEADERS === */
+        .page-title { font-size: 14px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 3px; font-weight: 600; margin-bottom: 12px; }
+        .section-light .page-title { color: var(--text-muted); }
+        .headline-highlight-dark h2 { font-size: 40px; font-weight: 800; color: white; margin-bottom: 12px; letter-spacing: 0.04em; }
+        .headline-highlight-dark h2 span { color: var(--azure); }
+        .headline-highlight { display: inline-block; border-bottom: 3px solid var(--azure); padding-bottom: 6px; margin-bottom: 36px; }
+        .headline-highlight h2 { font-size: 32px; font-weight: 800; color: var(--text-primary); margin: 0; letter-spacing: 0.04em; }
+        .section-intro-dark { font-size: 17px; color: var(--text-secondary); margin-bottom: 36px; max-width: 700px; }
+        .section-intro-light { font-size: 17px; color: var(--text-secondary); margin-bottom: 36px; max-width: 700px; }
+
+        /* === KPI CARDS === */
+        .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-bottom: 24px; }
+        .kpi-grid-secondary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 48px; }
+        .kpi-card {
+            background: var(--graphite);
+            border-top: 5px solid var(--azure);
+            padding: 28px 24px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .section-light .kpi-card { background: var(--divider); }
+        .kpi-value { font-size: 36px; font-weight: 800; color: var(--azure); line-height: 1.1; }
+        .kpi-label { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; color: var(--text-muted); font-weight: 600; margin-top: 6px; }
+        .kpi-change { font-size: 14px; font-weight: 600; margin-top: 8px; }
+        .kpi-change.up { color: var(--emerald); }
+        .kpi-change.down { color: var(--text-secondary); }
+        .kpi-change.neutral { color: var(--text-muted); }
+
+        /* === SUMMARY CARDS === */
+        .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 48px; }
+        .summary-card { padding: 28px; border-radius: 8px; }
+        .summary-card.improved { background: var(--graphite); border-top: 5px solid var(--emerald); }
+        .summary-card.worsened { background: var(--graphite); border-top: 5px solid var(--text-secondary); }
+        .section-light .summary-card.improved { background: var(--divider); }
+        .section-light .summary-card.worsened { background: var(--divider); }
+        .summary-card h4 { font-size: 14px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 16px; }
+        .summary-card.improved h4 { color: var(--emerald); }
+        .summary-card.worsened h4 { color: var(--text-secondary); }
+        .summary-card ul { list-style: none; padding: 0; }
+        .summary-card li { font-size: 14px; color: var(--text-secondary); padding: 6px 0 6px 20px; position: relative; border-bottom: 1px solid var(--divider); }
+        .summary-card li:last-child { border-bottom: none; }
+        .summary-card.improved li::before { content: '+'; position: absolute; left: 0; color: var(--emerald); font-weight: 700; }
+        .summary-card.worsened li::before { content: '\2212'; position: absolute; left: 0; color: var(--text-secondary); font-weight: 700; }
+
+        /* === TABLES === */
+        .qt-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 16px 0 24px; }
+        .qt-table th {
+            background: var(--obsidian); color: var(--azure); text-transform: uppercase; letter-spacing: 1.5px;
+            font-size: 12px; font-weight: 600; padding: 14px 18px; border-bottom: 2px solid var(--azure); text-align: left;
+        }
+        .qt-table td { padding: 14px 18px; border-bottom: 1px solid var(--divider); color: var(--text-secondary); vertical-align: top; }
+        .qt-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+        .qt-table td strong { color: var(--azure); }
+        .qt-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+        .qt-table td.ctr, .qt-table th.ctr { text-align: center; }
+
+        .section-light .qt-table th { background: var(--carbon); }
+        .section-light .qt-table td { border-bottom-color: var(--graphite); color: var(--text-secondary); }
+        .section-light .qt-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+        .section-light .qt-table td strong { color: var(--azure); }
+
+        /* === TAGS === */
+        .tag {
+            display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 1px; padding: 3px 10px; border-radius: 3px;
+        }
+        .tag-green { background: var(--emerald-bg); color: var(--emerald); }
+        .tag-red { background: var(--muted-bg); color: var(--text-secondary); }
+        .tag-amber { background: var(--cyan-bg); color: var(--cyan); }
+        .tag-blue { background: var(--azure-bg); color: var(--azure); }
+
+        /* === LEVEL BADGES === */
+        .tag-campaign { background: var(--azure-bg); color: var(--azure); }
+        .tag-adset { background: var(--cyan-bg); color: var(--cyan); }
+        .tag-ad { background: var(--muted-bg); color: var(--text-secondary); }
+
+        /* === SATURATION CELL HIGHLIGHTING === */
+        td.sat-warn { color: var(--cyan); font-weight: 600; }
+        td.sat-danger { color: var(--azure); font-weight: 600; }
+
+        /* === WIN CARDS === */
+        .win-card {
+            display: flex; gap: 16px; padding: 20px 24px;
+            background: rgba(52,211,153,0.06); border-left: 4px solid var(--emerald);
+            margin-bottom: 12px; border-radius: 6px;
+        }
+        .win-icon { font-size: 22px; color: var(--emerald); flex-shrink: 0; }
+        .win-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; }
+        .win-detail { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
+        .win-detail strong { color: var(--azure); }
+
+        /* === CHANGE GROUPS === */
+        .change-group { border: 1px solid var(--graphite); margin-bottom: 10px; overflow: hidden; border-radius: 6px; }
+        .change-group summary {
+            font-size: 14px; font-weight: 600; padding: 14px 20px; cursor: pointer;
+            background: var(--graphite); color: var(--text-primary); list-style: none; display: flex; align-items: center; gap: 10px;
+        }
+        .change-group summary::-webkit-details-marker { display: none; }
+        .change-group summary::before { content: '\25B8'; font-size: 10px; color: var(--azure); transition: transform 0.15s; display: inline-block; }
+        .change-group[open] summary::before { transform: rotate(90deg); }
+        .change-group[open] summary { border-bottom: 1px solid var(--divider); }
+        .change-count { font-size: 11px; font-weight: 600; background: var(--azure); color: white; padding: 2px 8px; border-radius: 10px; margin-left: auto; }
+        .change-list { padding: 0; }
+        .change-row { display: grid; grid-template-columns: 80px 1fr; gap: 10px; padding: 10px 20px; border-bottom: 1px solid var(--divider); font-size: 14px; color: var(--text-secondary); }
+        .change-row:last-child { border-bottom: none; }
+        .change-date { font-size: 13px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+        .change-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+        .section-light .change-group { border-color: var(--graphite); }
+        .section-light .change-group summary { background: var(--divider); color: var(--text-primary); }
+        .section-light .change-group summary::before { color: var(--azure); }
+        .section-light .change-count { background: var(--azure); color: white; }
+        .section-light .change-row { border-bottom-color: var(--graphite); color: var(--text-secondary); }
+
+        /* === PROBLEM CARDS === */
+        .problem-card { padding: 20px 24px; margin-bottom: 12px; border-left: 5px solid; border-radius: 6px; }
+        .problem-card.high { background: var(--azure-bg); border-color: var(--azure); }
+        .problem-card.medium { background: var(--cyan-bg); border-color: var(--cyan); }
+        .problem-card.low { background: var(--muted-bg); border-color: var(--text-muted); }
+        .problem-severity { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 4px; }
+        .problem-card.high .problem-severity { color: var(--azure); }
+        .problem-card.medium .problem-severity { color: var(--cyan); }
+        .problem-card.low .problem-severity { color: var(--text-muted); }
+        .problem-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+        .problem-detail { font-size: 14px; color: var(--text-secondary); }
+        .problem-detail strong { color: var(--azure); }
+
+        /* === RECOMMENDATION CARDS === */
+        .rec-card { display: grid; grid-template-columns: 56px 1fr; gap: 0; border: 1px solid var(--graphite); overflow: hidden; margin-bottom: 12px; border-radius: 6px; }
+        .rec-priority {
+            display: flex; align-items: center; justify-content: center;
+            font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+            color: white; writing-mode: vertical-lr; text-orientation: mixed; transform: rotate(180deg);
+        }
+        .rec-priority.high { background: var(--azure); }
+        .rec-priority.medium { background: var(--cyan); }
+        .rec-priority.low { background: var(--text-muted); }
+        .rec-body { padding: 16px 20px; background: var(--graphite); }
+        .rec-type { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 4px; }
+        .rec-type.offensive { color: var(--emerald); }
+        .rec-type.defensive { color: var(--text-secondary); }
+        .rec-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+        .rec-detail { font-size: 14px; color: var(--text-secondary); margin-bottom: 6px; }
+        .rec-detail strong { color: var(--azure); }
+        .rec-impact { font-size: 13px; color: var(--text-muted); font-style: italic; }
+        .section-light .rec-card { border-color: var(--graphite); }
+        .section-light .rec-body { background: var(--divider); }
+
+        /* === SUB-HEADER === */
+        .sub-header { font-size: 22px; font-weight: 700; color: var(--text-primary); margin: 36px 0 16px 0; padding-bottom: 8px; border-bottom: 2px solid var(--azure); display: inline-block; }
+
+        /* === HIGHLIGHT === */
+        .hl { background: rgba(14,134,245,0.15); padding: 1px 5px; font-weight: 600; color: var(--azure); border-radius: 2px; }
+
+        /* === MATCH BADGE === */
+        .match-badge { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 3px; background: var(--graphite); color: var(--text-secondary); }
+
+        /* === GEO ACCENT === */
+        .geo-accent { position: absolute; border: 2px solid rgba(14,134,245,0.06); border-radius: 50%; }
+
+        /* === TOC === */
+        .toc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 40px; margin-top: 20px; }
+        .toc-item { display: flex; align-items: center; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--divider); font-size: 15px; color: var(--text-secondary); text-decoration: none; }
+        .toc-item:hover { color: var(--azure); }
+        .toc-num { color: var(--azure); font-weight: 700; font-size: 14px; min-width: 28px; }
+
+        /* === FUNNEL DIRECTION INDICATORS === */
+        .funnel-up { color: var(--emerald); font-weight: 600; }
+        .funnel-down { color: var(--text-secondary); font-weight: 600; }
+        .funnel-flat { color: var(--text-muted); }
+
+        /* === FOOTER === */
+        .footer {
+            padding: 32px 80px; background: var(--obsidian); border-top: 2px solid var(--divider);
+            font-size: 13px; color: var(--text-muted); display: flex; justify-content: space-between; align-items: center;
+        }
+        .footer .azure-mark { color: var(--azure); font-weight: 600; }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 900px) {
+            .hero { padding: 60px 30px; }
+            .hero h1 { font-size: 36px; }
+            .section-dark, .section-light { padding: 50px 30px; }
+            .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+            .kpi-grid-secondary { grid-template-columns: 1fr; }
+            .summary-grid { grid-template-columns: 1fr; }
+            .toc-grid { grid-template-columns: 1fr; }
+            .rec-card { grid-template-columns: 1fr; }
+            .rec-priority { writing-mode: horizontal-tb; transform: none; padding: 8px 16px; }
+            .footer { padding: 32px 30px; flex-direction: column; gap: 8px; text-align: center; }
+        }
+
+        @media print {
+            body { background: #131316; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .hero { min-height: auto; }
+            .card { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===================== HERO ===================== -->
+    <div class="hero">
+        <div class="geo"></div>
+        <div class="geo2"></div>
+        <div class="kc-monogram">KC</div>
+        <div class="brand-tag">Weekly Optimization</div>
+        <h1>Pott Candles<br><span>Performance Report</span></h1>
+        <div class="subtitle">2026-06-07 to 2026-06-13</div>
+        <div class="meta">
+            <span>Account: act_552116272670678</span><span class="sep">|</span>
+            <span>Target ROAS: 2.0x</span><span class="sep">|</span>
+            <span>Attribution: 1-day view, 7-day click</span><span class="sep">|</span>
+            <span>Run Type: Weekly Optimization</span>
+        </div>
+    </div>
+
+    <!-- ===================== SECTION DIVIDER ===================== -->
+    <div class="section-divider"></div>
+
+    <!-- ===================== TOC (Obsidian) ===================== -->
+    <div class="section-dark" style="padding-bottom:48px;">
+        <div class="page-title">Contents</div>
+        <div class="headline-highlight-dark"><h2>Report <span>Overview</span></h2></div>
+        <div class="toc-grid">
+            <a class="toc-item" href="#s1"><span class="toc-num">01</span> Performance Summary</a>
+            <a class="toc-item" href="#s5"><span class="toc-num">05</span> Recommended Actions</a>
+            <a class="toc-item" href="#s2"><span class="toc-num">02</span> Wins &amp; What's Working</a>
+            <a class="toc-item" href="#s6"><span class="toc-num">06</span> Exact Change Recommendations</a>
+            <a class="toc-item" href="#s3"><span class="toc-num">03</span> Account Changes</a>
+            <a class="toc-item" href="#s7"><span class="toc-num">07</span> Creative &amp; Funnel Deep Dive</a>
+            <a class="toc-item" href="#s4"><span class="toc-num">04</span> Problems Identified</a>
+            <a class="toc-item" href="#" style="visibility:hidden;"></a>
+        </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 1: PERFORMANCE SUMMARY (Obsidian) ===================== -->
+    <div class="section-dark" id="s1">
+        <div class="geo-accent" style="right:-100px;top:-100px;width:400px;height:400px;"></div>
+        <div class="page-title">Section 01</div>
+        <div class="headline-highlight-dark"><h2>Performance <span>Summary</span></h2></div>
+        <div class="section-intro-dark">Key metrics for the trailing 7 days compared to the prior period, using 1-day view, 7-day click attribution.</div>
+
+        <!-- Primary KPI Cards -->
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-value">£6,401</div>
+                <div class="kpi-label">Spend</div>
+                <div class="kpi-change up">+5.8% WoW</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">177</div>
+                <div class="kpi-label">Purchases</div>
+                <div class="kpi-change down">-15.7% WoW</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">£13,077</div>
+                <div class="kpi-label">Purchase Value</div>
+                <div class="kpi-change down">-16.4% WoW</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">2.04x</div>
+                <div class="kpi-label">ROAS</div>
+                <div class="kpi-change down">-21.0% WoW</div>
+            </div>
+        </div>
+
+        <!-- Secondary KPI Cards -->
+        <div class="kpi-grid-secondary">
+            <div class="kpi-card">
+                <div class="kpi-value">£18.57</div>
+                <div class="kpi-label">CPM</div>
+                <div class="kpi-change up">-6.8% WoW</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">2.64</div>
+                <div class="kpi-label">Frequency</div>
+                <div class="kpi-change up">-4.2% WoW</div>
+            </div>
+        </div>
+
+        <!-- Improved / Needs Attention -->
+        <div class="summary-grid">
+            <div class="summary-card improved">
+                <h4><i class="fas fa-arrow-up" style="margin-right:8px;"></i>Improved</h4>
+                <ul>
+                    
+                    <li>Account ROAS held 2.04x — 4th consecutive week above the 2.0x target</li>
+                    
+                    <li>Reach +18.5% to 130,669 (3rd consecutive growth week)</li>
+                    
+                    <li>CPM -6.8% to £18.57 (Meta still opening cheaper inventory)</li>
+                    
+                    <li>Frequency -4.2% to 2.64 (saturation easing, not building)</li>
+                    
+                    <li>Account CTR +5.5% to 1.85% (engagement quality up as audience widens)</li>
+                    
+                    <li>Cook Candles ROAS +38.2% to 2.55x at held £175/day (recovery validated)</li>
+                    
+                    <li>Subscription 7D Click ROAS +179% to 3.71x</li>
+                    
+                    <li>Ad 465 Cook Founder VO 2.96x on £974, 34 purchases (+66.8% ROAS) — top spender healthy</li>
+                    
+                </ul>
+            </div>
+            <div class="summary-card worsened">
+                <h4><i class="fas fa-arrow-down" style="margin-right:8px;"></i>Needs Attention</h4>
+                <ul>
+                    
+                    <li>Account ROAS -21.0% to 2.04x (mean reversion from record 2.59x)</li>
+                    
+                    <li>Purchases -15.7% to 177; Revenue -16.4% to £13,077; CPA +25.6% to £36.16</li>
+                    
+                    <li>Account ATC rate -21.8% and overall CVR -24.9% (mid-funnel softening)</li>
+                    
+                    <li>NC Event Test -47.2% to 1.11x on £1,574 (largest spend, deepest underperformer)</li>
+                    
+                    <li>Tomato Vine June -50.9% to 3.54x (launch normalization + manager +20% scale)</li>
+                    
+                    <li>Testing 17/4 -47.9% to 0.94x (below break-even, week 8 on identical broad audience)</li>
+                    
+                    <li>19 fatigued + 19 warning ads in top 60 by spend (Starter Pack legacy creatives stale)</li>
+                    
+                    <li>Evergreen -38.1% and Roses May -39.4% (still at/above target, but off recovery peaks)</li>
+                    
+                </ul>
+            </div>
+        </div>
+
+        <!-- Top Campaigns Table -->
+        <div class="sub-header">Top Campaigns by Spend</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Campaign</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">Value</th>
+                    <th class="ctr">ROAS</th>
+                    <th>vs Target</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Cold & Warm | New Customer Event Test</td>
+                    <td class="num ctr">£1,574</td>
+                    <td class="num ctr">24</td>
+                    <td class="num ctr">£1,753</td>
+                    <td class="num ctr">1.11x</td>
+                    <td><span class="tag tag-red">Below 1.5x</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Cook Candles</td>
+                    <td class="num ctr">£1,223</td>
+                    <td class="num ctr">38</td>
+                    <td class="num ctr">£3,115</td>
+                    <td class="num ctr">2.55x</td>
+                    <td><span class="tag tag-green">Above 2.0x</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Citronella May 2026</td>
+                    <td class="num ctr">£1,202</td>
+                    <td class="num ctr">28</td>
+                    <td class="num ctr">£2,425</td>
+                    <td class="num ctr">2.02x</td>
+                    <td><span class="tag tag-green">Above 2.0x</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Tomato Vine June 2026</td>
+                    <td class="num ctr">£869</td>
+                    <td class="num ctr">44</td>
+                    <td class="num ctr">£3,072</td>
+                    <td class="num ctr">3.54x</td>
+                    <td><span class="tag tag-green">Above 2.0x</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Evergreen 2026</td>
+                    <td class="num ctr">£525</td>
+                    <td class="num ctr">17</td>
+                    <td class="num ctr">£1,048</td>
+                    <td class="num ctr">2.00x</td>
+                    <td><span class="tag tag-amber">Near target</span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Underperforming Campaigns -->
+        <div class="sub-header">Underperforming Campaigns</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin:8px 0 16px; font-size:12px; color:var(--text-muted);">
+            <div><span class="tag tag-red">Pause</span> Zero purchases, consistent</div>
+            <div><span class="tag tag-amber">Declining</span> Was at/near target, now worsening</div>
+            <div><span class="tag tag-amber">Investigate</span> High spend, well above target</div>
+            <div><span class="tag tag-amber">Evaluate</span> Some purchases but above target</div>
+            <div><span class="tag tag-blue">Monitor</span> Low spend, watch for now</div>
+        </div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Campaign</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">ROAS (Prev)</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Cold & Warm | New Customer Event Test</td>
+                    <td class="num ctr">£1,574</td>
+                    <td class="num ctr">24</td>
+                    <td class="num ctr">2.11x</td>
+                    <td><span class="tag tag-amber">Investigate</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Evergreen 2026</td>
+                    <td class="num ctr">£525</td>
+                    <td class="num ctr">17</td>
+                    <td class="num ctr">3.23x</td>
+                    <td><span class="tag tag-amber">Evaluate</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Testing 17/4</td>
+                    <td class="num ctr">£420</td>
+                    <td class="num ctr">7</td>
+                    <td class="num ctr">1.80x</td>
+                    <td><span class="tag tag-amber">Declining</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Cold & Warm | Ocean/Sea Salt</td>
+                    <td class="num ctr">£349</td>
+                    <td class="num ctr">7</td>
+                    <td class="num ctr">1.53x</td>
+                    <td><span class="tag tag-amber">Evaluate</span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Frequency & Saturation Alerts -->
+        <div class="sub-header">Frequency &amp; Saturation Alerts</div>
+        <p class="section-intro-dark" style="margin-bottom:16px;">Only one entity breached a frequency threshold this week — the Subscription 7D Click retention campaign and its single ad set at frequency 3.11. No prospecting campaign breached any saturation threshold; account frequency actually fell -4.2% while reach grew +18.5%, so audience saturation continues to ease.</p>
+
+        
+
+        
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Entity</th>
+                    <th class="ctr">Level</th>
+                    <th class="ctr">Frequency (7d)</th>
+                    <th class="ctr">CPM (7d)</th>
+                    <th class="ctr">CTR (7d)</th>
+                    <th class="ctr">Reach (7d)</th>
+                    <th class="ctr">Freq WoW</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Hot | Retention | Subscription | 7D Click</td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr sat-danger">3.11</td>
+                    <td class="num ctr ">£16.30</td>
+                    <td class="num ctr">2.28%</td>
+                    <td class="num ctr">2,073</td>
+                    <td class="num ctr"><span class="kpi-change down">+0.07</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Ad Set 1 - All Non Subscription Customers L180D Exclude Purc...</td>
+                    <td class="ctr"><span class="tag tag-adset">Ad Set</span></td>
+                    <td class="num ctr sat-danger">3.11</td>
+                    <td class="num ctr ">£16.30</td>
+                    <td class="num ctr">2.28%</td>
+                    <td class="num ctr">2,073</td>
+                    <td class="num ctr"><span class="kpi-change neutral">N/A</span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+        <p style="font-size: 13px; color: var(--text-secondary); margin: 4px 0;"><strong>Subscription 7D Click:</strong> Frequency 3.11 (and the same on its single ad set) is chronic for a retention campaign with a deliberately small audience (reach 2,073). Acceptable for its objective, but it caps scale headroom and is compounded by a 343-day-old creative bank (Ad 50/51). The fix is creative refresh, not budget.</p>
+        
+        <p style="font-size: 13px; color: var(--text-secondary); margin: 4px 0;"><strong>Prospecting campaigns — no saturation this week:</strong> New Customer Event Test frequency actually fell -0.41 with reach +53%, the opposite of saturation. Account frequency dropped -4.2% to 2.64 while reach grew +18.5% — the audience pool is still opening, so NCE Test's underperformance is an audience-quality / creative problem, not an exhaustion problem.</p>
+        
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 2: WINS (Carbon) ===================== -->
+    <div class="section-light" id="s2">
+        <div class="page-title">Section 02</div>
+        <div class="headline-highlight"><h2>Wins &amp; What's Working</h2></div>
+        <div class="section-intro-light">Eight wins this week. The headline: account ROAS held 2.04x — a 4th consecutive week above the 2.0x target — even as the account pulled back from last week's record 2.59x. Cook Candles recovered to 2.55x at its held budget, audience expansion continued for a 3rd straight week (reach +18.5%, CPM -6.8%), and Tomato Vine still delivered the account's best CPA at £19.74.</div>
+
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Account ROAS held 2.04x — 4th consecutive week above target</div>
+                <div class="win-detail">Despite a -21% pullback from last week's record 2.59x, the account stayed above the 2.0x target on <strong>£6,400 spend, 177 purchases, £13,077 revenue</strong> at £36.16 CPA. 9-week trajectory: 1.00 → 1.19 → 1.49 → 1.52 → 1.61 → 2.14 → 2.38 → 2.59 → <strong>2.04</strong>. The pullback is mean reversion from the Tomato Vine launch spike, not a structural break.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Cook Candles recovered to 2.55x (+38.2%) at held budget</div>
+                <div class="win-detail">Cook delivered <strong>£3,115 revenue, 38 purchases at £32.20 CPA</strong> — the manager held budget at £175/day against last week's revert recommendation, and Cook absorbed the scale a week later. <strong>This vindicates the "don't revert warm recoveries" learning</strong>: the over-scale concern resolved itself. Founder VO anchor Ad 465 led with 2.96x on £974 and 34 purchases.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Audience expansion continues — reach +18.5%, CPM -6.8%, freq -4.2%</div>
+                <div class="win-detail">Reach grew to <strong>130,669 (3rd consecutive growth week)</strong> while CPM fell to £18.57 and frequency dropped to 2.64. Account CTR rose +5.5% to 1.85%. <strong>Saturation continues to ease, not build</strong> — the Tomato Vine launch reset the account-level audience clock and the benefit is still flowing.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Tomato Vine June still the account's best CPA at £19.74</div>
+                <div class="win-detail">Even after normalizing from its 7.21x launch to <strong>3.54x on £869, 44 purchases</strong>, Tomato Vine remains the most efficient acquisition engine in the account (£19.74 CPA vs £36.16 account average) with reach +66% and frequency just 1.68 — still the most headroom of any campaign.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Subscription 7D Click rebounded to 3.71x (+179%)</div>
+                <div class="win-detail">The retention campaign produced <strong>£390 revenue, 7 purchases at £15.00 CPA</strong> on £105 spend. The bounce is noise-prone on a tiny audience (Ad 51 swung to 7.29x), but it confirms the retention pool still converts when reached — the constraint is the 343-day-old creative bank, not demand.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Citronella & Evergreen holding target at held budgets</div>
+                <div class="win-detail">Citronella held <strong>2.02x on £1,202 (28 purchases)</strong> at £172/day and Evergreen held <strong>2.00x on £525 (17 purchases)</strong> at £75/day. Both gave back some of their recovery peaks but stayed at the 2.0x target — held budgets are proving more durable than forced scale, a now four-times-validated pattern.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Healthy creative outliers worth scaling</div>
+                <div class="win-detail"><strong>Ad 405 Roses Refill Scent Story (8.15x), Ad 386 Starter Pack UGC (3.90x, +214.7% ROAS), Ad 384 Ocean Sea Salt (4.11x)</strong> all ran healthy on small spend. Ad 386 in particular is a fresh (13-day) Starter Pack creative outperforming the fatigued legacy bank around it — a template for the Starter Pack refresh.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Scent-specific campaigns still carry the account</div>
+                <div class="win-detail">Cook (2.55x), Tomato Vine (3.54x), Citronella (2.02x), Roses (2.51x) and Subscription (3.71x) all beat or met target. Every below-target campaign (NCE Test, Testing 17/4, Ocean) is a generic Starter-Pack-angle campaign — <strong>reinforcing the core strategy that scent/product-specific creative outperforms generic angles</strong>.</div>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 3: ACCOUNT CHANGES (Obsidian) ===================== -->
+    <div class="section-dark" id="s3">
+        <div class="geo-accent" style="left:-80px;bottom:-80px;width:350px;height:350px;"></div>
+        <div class="page-title">Section 03</div>
+        <div class="headline-highlight-dark"><h2>Account <span>Changes</span></h2></div>
+        <div class="section-intro-dark">2 campaign budget changes detected: Tomato Vine June scaled +20% (£120 → £144/day) and Roses May cut further (£25 → £15/day). No new campaigns, no ad set structural changes this week.</div>
+
+        
+
+        
+        
+        <details class="change-group">
+            <summary>Campaign Budget Changes <span class="change-count">2</span></summary>
+            <div class="change-list">
+                
+                <div class="change-row">
+                    <div class="change-date">~2026-06-08</div>
+                    <div><strong>Tomato Vine June 2026</strong> — budget £120/day → £144/day (manager scaled +20%)
+                        <div class="change-meta">Followed by -50.9% ROAS (7.21x → 3.54x). Largely natural launch normalization, but the +20% jump repeats the over-scale pattern (4th consecutive week)</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">~2026-06-08</div>
+                    <div><strong>Roses May 2026</strong> — budget £25/day → £15/day (manager cut further)
+                        <div class="change-meta">Roses held 2.51x at the smaller budget. The over-cut pattern continues but the spend is now immaterial (£134/wk)</div>
+                    </div>
+                </div>
+                
+            </div>
+        </details>
+        
+        <details class="change-group">
+            <summary>Ad Set Changes <span class="change-count">0</span></summary>
+            <div class="change-list">
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-13</div>
+                    <div>No ad set structural changes detected
+                        <div class="change-meta">0 newly active, 0 newly paused, 0 budget changes on existing active ad sets</div>
+                    </div>
+                </div>
+                
+            </div>
+        </details>
+        
+        <details class="change-group">
+            <summary>Recommendation Implementation Status <span class="change-count">6</span></summary>
+            <div class="change-list">
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-06</div>
+                    <div>Revert Cook £175 → £147/day
+                        <div class="change-meta">NOT IMPLEMENTED (held £175) — and the hold was VINDICATED: Cook recovered to 2.55x (+38%). Learning reinforced: do not revert warm recoveries on a single-week dip</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-06</div>
+                    <div>Revert Citronella £172 → £144/day
+                        <div class="change-meta">NOT IMPLEMENTED (held £172) — Citronella recovered to 2.02x (at target). Hold was fine</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-06</div>
+                    <div>Reduce NC Event Test £225 → £175/day
+                        <div class="change-meta">NOT IMPLEMENTED (still £225) — and NCE Test crashed to 1.11x. The cut is now overdue across 4+ weeks</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-06</div>
+                    <div>Scale Tomato Vine £120 → £200/day
+                        <div class="change-meta">PARTIALLY IMPLEMENTED — scaled to £144 (+20%). ROAS normalized to 3.54x; further scale not advised this week</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-06</div>
+                    <div>Increase Evergreen £75 → £100/day
+                        <div class="change-meta">NOT IMPLEMENTED (held £75) — Evergreen held 2.00x at target</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-06</div>
+                    <div>Pause Ad 50/51 Subscription stale creatives
+                        <div class="change-meta">NOT IMPLEMENTED — both still running at 343 days</div>
+                    </div>
+                </div>
+                
+            </div>
+        </details>
+        
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 4: PROBLEMS (Carbon) ===================== -->
+    <div class="section-light" id="s4">
+        <div class="page-title">Section 04</div>
+        <div class="headline-highlight"><h2>Problems Identified</h2></div>
+        <div class="section-intro-light">9 problems identified, ranked high to low. The dominant themes: New Customer Event Test remains the single largest source of waste at 1.11x on £1,574, the account-wide mid-funnel softened (ATC rate -21.8%, overall CVR -24.9%), and the Starter Pack creative bank — the lead product — is now visibly fatigued and concentrated in the two below-target campaigns.</div>
+
+        
+        <div class="problem-card high">
+            <div class="problem-severity">HIGH</div>
+            <div class="problem-title">New Customer Event Test 1.11x on £1,574 — the single largest source of waste</div>
+            <div class="problem-detail">The biggest-spend campaign in the account fell -47.2% WoW to <strong>1.11x ROAS, £65.59 CPA on 24 purchases</strong>. Reach surged +53% while ROAS collapsed — the £225/day budget is chasing a low-quality slice of the audience. This is the <strong>4th+ consecutive week sub-target with the budget-cut recommendation never implemented</strong>. At 1.11x, roughly £700/week is being spent below break-even.</div>
+        </div>
+        
+        <div class="problem-card high">
+            <div class="problem-severity">HIGH</div>
+            <div class="problem-title">Account-wide mid-funnel softened: ATC rate -21.8%, overall CVR -24.9%</div>
+            <div class="problem-detail">Purchases fell -15.7% and revenue -16.4% while spend rose +5.8%. Link CTR (-1.1%) and LP view rate (-4.3%) held, but <strong>add-to-cart rate dropped from 22.8% to 17.8%</strong> — the drop-off is between landing page and cart. Part is mean reversion from the Tomato Vine launch spike, but a -22% ATC swing warrants watching the product pages and CAPI v2 attribution (still maturing since the 14 Apr deploy).</div>
+        </div>
+        
+        <div class="problem-card high">
+            <div class="problem-severity">HIGH</div>
+            <div class="problem-title">Starter Pack creative bank — the lead product — is visibly fatigued</div>
+            <div class="problem-detail">The priority product's creatives are the oldest and weakest in the account: <strong>Ad 344 (70d, 0.55x, purchases 8→3), Ad 358 (70d, 0.99x), Ad 366 (87d, 0.66x), Ad 388 (56d, 0.66x, CTR -35%), Ad 387 (56d, 0 purchases, CTR -48%)</strong>. These sit inside the two below-target campaigns (NCE Test, Testing 17/4), so the Starter Pack creative debt is directly driving the account's underperformance. Fresh Ad 386 (13d, 3.90x) proves new Starter Pack creative still works.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">MEDIUM</div>
+            <div class="problem-title">Testing 17/4 collapsed to 0.94x (-47.9%) — week 8 audience fatigue</div>
+            <div class="problem-detail">Below break-even on £420, 7 purchases at £59.94 CPA. The campaign has now run 8+ weeks on the identical "Broad - Exclude Customers" audience — matching the previously observed <strong>6-7 week fatigue ceiling on un-refreshed broad audiences</strong>. Its ads (Ad 388, 382, 387, 420) are mostly fatigued.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">MEDIUM</div>
+            <div class="problem-title">Tomato Vine -50.9% after manager +20% scale (£120 → £144/day)</div>
+            <div class="problem-detail">Mostly natural launch normalization (7.21x → 3.54x is still excellent), but the +20% budget jump repeats the over-scale pattern for the <strong>4th consecutive week</strong>. The week-1 hero creatives normalized together (Ad 489 8.13x→2.50x, Ad 474 10.03x→4.43x, Ad 483 5.11x). Not a problem yet — but do not stack another scale on top this week.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">MEDIUM</div>
+            <div class="problem-title">Fatigue debt rising: 19 fatigued + 19 warning ads in top 60 (up from 13)</div>
+            <div class="problem-detail">Excluding the Tomato Vine launch-normalizers (which are still healthy ROAS), roughly <strong>10 genuinely fatigued legacy ads are burning ~£1,200/week</strong>: Ad 344, 358, 366, 367, 388, 387, 382, 420, 422, 461. Most are 56-343 days old. The debt is accelerating despite repeated pause recommendations.</div>
+        </div>
+        
+        <div class="problem-card low">
+            <div class="problem-severity">LOW</div>
+            <div class="problem-title">Subscription creative bank stale at 343 days (Ad 50/51)</div>
+            <div class="problem-detail">The 3.71x bounce is welcome but noise-prone on a 2,073-reach audience at frequency 3.11. Ad 50 ran at 0.44x, Ad 51 swung to 7.29x — <strong>variance this wide signals a saturated audience seeing 343-day-old creative</strong>. Pause recommendations have stood 5+ weeks.</div>
+        </div>
+        
+        <div class="problem-card low">
+            <div class="problem-severity">LOW</div>
+            <div class="problem-title">Ad 422 Flora UGC dual-placement burnout (again)</div>
+            <div class="problem-detail">Ran in both Ocean/Sea Salt and NCE Test simultaneously and collapsed: <strong>0.83x (-74%) with CTR -38%</strong> in Ocean, 0 purchases in NCE Test. This is the 3rd confirmed same-week dual-placement burnout (after Ad 411 Roses and the earlier Ad 422 instance) — the "no cold creative in two campaigns" rule is now firmly established.</div>
+        </div>
+        
+        <div class="problem-card low">
+            <div class="problem-severity">LOW</div>
+            <div class="problem-title">Roses May over-cut to £15/day while at 2.51x</div>
+            <div class="problem-detail">The manager cut Roses from £25 → £15/day even though it held 2.51x ROAS (above target). The over-correction pattern persists, but at £134/week spend the opportunity cost is now immaterial — worth a small restore rather than a flag.</div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 5: RECOMMENDATIONS (Obsidian) ===================== -->
+    <div class="section-dark" id="s5">
+        <div class="geo-accent" style="right:-60px;top:40px;width:300px;height:300px;"></div>
+        <div class="page-title">Section 05</div>
+        <div class="headline-highlight-dark"><h2>Recommended <span>Actions</span></h2></div>
+        <div class="section-intro-dark">14 recommended actions — 6 offensive (hold the recovered warm winners, refresh the Starter Pack creative bank, scale healthy outliers) and 8 defensive (cut NCE Test, clean up Testing 17/4, pause fatigued legacy creatives). The over-riding theme this week is HOLD: the manager's decision to hold Cook and Citronella against last week's revert recommendations was vindicated.</div>
+
+        <div class="sub-header">Scale Wins (Offensive)</div>
+
+        
+        <div class="rec-card">
+            <div class="rec-priority high">HIGH</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">HOLD Cook Candles at £175/day — do not revert</div>
+                <div class="rec-detail">Cook recovered to 2.55x at the held £175. <strong>Reverting now would repeat last week's mistaken revert recommendation</strong>. Hold for at least one more week; only consider a graduated +£10-15 step if it sustains 2.5x+.</div>
+                <div class="rec-impact">Protects a £3,115/week revenue line at recovered efficiency.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority high">HIGH</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">Refresh the Starter Pack creative bank (lead product)</div>
+                <div class="rec-detail">Produce <strong>3-4 new scent-specific Starter Pack angles</strong> to feed NCE Test and Testing 17/4. The legacy bank (Ad 344, 358, 366, 388 — 56-87 days) is the root cause of both below-target campaigns. Use fresh Ad 386 (3.90x) as the proof-of-concept template.</div>
+                <div class="rec-impact">Highest-leverage creative work available — directly addresses the two weakest campaigns and the priority product.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">HOLD Tomato Vine at £144/day this week — let it stabilize</div>
+                <div class="rec-detail">After launch normalization to 3.54x and a +20% scale, do not stack another increase. Once it holds 3.5x+ for a week, resume graduated +£15/day steps. Frequency 1.68 means the headroom is still there for later.</div>
+                <div class="rec-impact">Avoids a 5th over-scale; preserves the account's best-CPA engine.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">Build 2-3 more Tomato Vine creatives to extend the bank</div>
+                <div class="rec-detail">The week-1 heroes (Ad 489, 474, 483) are all normalizing together. Extending from 4 to 6-7 creatives sustains the scale runway — the same pattern that worked for Citronella and Cook.</div>
+                <div class="rec-impact">Sustains Tomato Vine scale runway into July.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">Scale healthy Starter Pack creative Ad 386 within NCE Test</div>
+                <div class="rec-detail">Ad 386 (13d, 3.90x, +214.7% ROAS) is the one fresh, healthy Starter Pack creative inside the weakest campaign. Manually nudge spend toward it as the legacy ads are paused.</div>
+                <div class="rec-impact">Gives NCE Test a healthy creative to redistribute toward.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority low">LOW</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">OFFENSIVE</div>
+                <div class="rec-title">Restore Roses May £15/day → £25/day</div>
+                <div class="rec-detail">Manager over-cut a 2.51x campaign. Small graduated restore re-opens the reach that the cut closed, at proven efficiency.</div>
+                <div class="rec-impact">Recovers a few hundred £/week of efficient revenue.</div>
+            </div>
+        </div>
+        
+
+        <div class="sub-header">Fix Problems (Defensive)</div>
+
+        
+        <div class="rec-card">
+            <div class="rec-priority high">HIGH</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Pause Ad 344 + Ad 358 in NC Event Test, then cut budget £225 → £150/day</div>
+                <div class="rec-detail">Ad 344 (70d) runs 0.55x with purchases collapsed 8→3; Ad 358 (70d) runs 0.99x at -80% ROAS. Together ~£800/week near or below break-even. After pausing them, <strong>cut the campaign budget — the cut has been recommended 4+ weeks and never implemented while ROAS slid to 1.11x</strong>.</div>
+                <div class="rec-impact">~£75/day reallocated from the account's deepest underperformer to Cook/Tomato Vine.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority high">HIGH</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Clean up Testing 17/4: pause fatigued ads + refresh audience or cut to £30/day</div>
+                <div class="rec-detail">Pause Ad 388, 382, 387, 420 (all fatigued, 0-1 purchases). The campaign is at 0.94x in week 8 on an un-refreshed broad audience. <strong>Either refresh the audience (new LAL / interest variant) or halve the budget</strong> until new Starter Pack creative is ready.</div>
+                <div class="rec-impact">Stops ~£420/week of below-break-even spend.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Pause legacy Starter Pack creatives Ad 366 (87d) and Ad 367 (88d)</div>
+                <div class="rec-detail">Ad 366 runs 0.66x at 87 days; Ad 367 runs at CTR -22% / ROAS -33% at 88 days. Both are well past the creative staleness threshold with declining metrics.</div>
+                <div class="rec-impact">Removes ~£170/week of stale-creative spend.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Pause Ad 50 + refresh the Subscription creative bank</div>
+                <div class="rec-detail">Ad 50 (343d) ran 0.44x. Keep Ad 51 for now given its 7.29x bounce, but <strong>produce fresh retention creative this week</strong> — the bank is 343 days old and the audience is saturated at frequency 3.11.</div>
+                <div class="rec-impact">Removes dead creative; sets up a durable retention refresh.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Pause Ad 422 Flora UGC and formalize the no-dual-placement rule</div>
+                <div class="rec-detail">Ad 422 burned out across Ocean and NCE Test simultaneously (0.83x, -74% CTR). This is the 3rd confirmed dual-placement burnout. Pause it and <strong>stop running any single cold creative in two campaigns at once</strong>.</div>
+                <div class="rec-impact">Prevents recurring creative burnouts.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">MEDIUM</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Pause Ad 461 Cook Founder VO (24d, 0.85x, -96%)</div>
+                <div class="rec-detail">One Founder VO variant degraded sharply (ROAS -96% to 0.85x on £32) while the anchor Ad 465 stayed healthy at 2.96x. Trim the weak variant so Meta concentrates on the working creative.</div>
+                <div class="rec-impact">Tightens Cook's creative rotation around the proven winner.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority low">LOW</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Monitor account ATC rate / CVR — investigate if the drop persists</div>
+                <div class="rec-detail">ATC rate -21.8% and CVR -24.9% are partly mean reversion. If they stay down next week, <strong>investigate product-page load/relevance and verify CAPI v2 purchase attribution</strong> (still maturing since 14 Apr).</div>
+                <div class="rec-impact">Catches a genuine funnel break early vs a one-week artefact.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority low">LOW</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">DEFENSIVE</div>
+                <div class="rec-title">Pause near-zero-purchase legacy ads (Ad 382, 387, 378)</div>
+                <div class="rec-detail">A cluster of 0-purchase, ROAS -100% ads on small spend continues to bleed. Sweep them out alongside the Testing 17/4 cleanup.</div>
+                <div class="rec-impact">Removes ~£100/week of pure waste.</div>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 6: EXACT CHANGES (Carbon) ===================== -->
+    <div class="section-light" id="s6">
+        <div class="page-title">Section 06</div>
+        <div class="headline-highlight"><h2>Exact Change Recommendations</h2></div>
+        <div class="section-intro-light">Specific, actionable changes ready to implement in Meta Ads Manager.</div>
+
+        
+        <div class="sub-header">Ads to Pause</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Name</th>
+                    <th>Ad Set</th>
+                    <th class="ctr">CTR (7d)</th>
+                    <th class="ctr">Frequency</th>
+                    <th class="ctr">Fatigue Status</th>
+                    <th class="ctr">Spend (7d)</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Ad 344 | Starter Pack | Beginning Refillable (70d)</strong></td>
+                    <td>New Customer Event Test</td>
+                    <td class="num ctr">3.18% / 1.54%</td>
+                    <td class="num ctr">1.46</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£404</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>358 | Starter Pack | Grown-Up Candles UGC (70d)</strong></td>
+                    <td>New Customer Event Test</td>
+                    <td class="num ctr">1.98%</td>
+                    <td class="num ctr">1.28</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£409</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 422 | Flora UGC | Anti-Disposable (dual placement)</strong></td>
+                    <td>Ocean/Sea Salt + NCE Test</td>
+                    <td class="num ctr">1.03% / 1.46%</td>
+                    <td class="num ctr">1.46</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£150</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 366 | Starter Pack | Buy One You Can Refill (87d)</strong></td>
+                    <td>Legacy UGC (17/3)</td>
+                    <td class="num ctr">2.60%</td>
+                    <td class="num ctr">1.32</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£415</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 388 | Starter Pack | UGC unboxing + refill (56d)</strong></td>
+                    <td>Testing 17/4</td>
+                    <td class="num ctr">1.32%</td>
+                    <td class="num ctr">1.70</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£103</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 420 | Flora UGC | Seasonal Subscription (35d)</strong></td>
+                    <td>Testing 17/4</td>
+                    <td class="num ctr">1.93%</td>
+                    <td class="num ctr">1.68</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£93</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 367 | Starter Pack | 3 Reasons To Switch (88d)</strong></td>
+                    <td>Evergreen 2026</td>
+                    <td class="num ctr">1.64%</td>
+                    <td class="num ctr">1.34</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£59</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 387 | Starter Pack | unboxing b-roll (56d)</strong></td>
+                    <td>Testing 17/4</td>
+                    <td class="num ctr">0.74%</td>
+                    <td class="num ctr">1.36</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£37</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 382 | Spring Collection | Social Proof (56d)</strong></td>
+                    <td>Testing 17/4</td>
+                    <td class="num ctr">0.87%</td>
+                    <td class="num ctr">1.64</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£40</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 461 | Cook Candle | Founder VO (24d, weak variant)</strong></td>
+                    <td>Cook Candles</td>
+                    <td class="num ctr">1.29%</td>
+                    <td class="num ctr">1.37</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£32</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 50 | Static | Seasonal Subscription Emma (343d)</strong></td>
+                    <td>Subscription 7D Click</td>
+                    <td class="num ctr">2.97%</td>
+                    <td class="num ctr">2.19</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£38</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+
+        
+        <div class="sub-header">Budget Adjustments</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Entity</th>
+                    <th class="ctr">Level</th>
+                    <th class="ctr">Current Budget</th>
+                    <th class="ctr">Recommended Budget</th>
+                    <th>Reason</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>New Customer Event Test</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£225/day</td>
+                    <td class="num ctr">£150/day</td>
+                    <td>1.11x ROAS on the largest spend, 4+ weeks sub-target. Pause Ad 344/358 first, then cut — the cut has never been implemented</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Testing 17/4</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£60/day</td>
+                    <td class="num ctr">£30/day</td>
+                    <td>0.94x below break-even, week 8 on un-refreshed broad audience. Halve until new Starter Pack creative is ready</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Roses May 2026</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£15/day</td>
+                    <td class="num ctr">£25/day</td>
+                    <td>Manager over-cut a 2.51x campaign. Graduated restore to re-open reach at proven efficiency</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cook Candles</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£175/day</td>
+                    <td class="num ctr">£175/day (HOLD)</td>
+                    <td>Recovered to 2.55x at this budget — do NOT revert. Hold one more week before any graduated step</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Tomato Vine June 2026</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£144/day</td>
+                    <td class="num ctr">£144/day (HOLD)</td>
+                    <td>Just scaled +20% and normalized to 3.54x. Let it stabilize this week; resume graduated steps once it holds 3.5x+</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Subscription 7D Click</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£15/day</td>
+                    <td class="num ctr">£15/day (HOLD)</td>
+                    <td>Hold budget but refresh creative — the 343d bank, not the budget, is the constraint</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+        <div class="sub-header">Audience Changes</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Set</th>
+                    <th>Current Targeting</th>
+                    <th>Recommended Change</th>
+                    <th>Reason</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Testing 17/4 "Broad - Exclude Customers"</strong></td>
+                    <td>Broad cold, customer exclusion only — unchanged 8+ weeks</td>
+                    <td>Refresh audience: add a LAL or interest-stacked variant ad set, or pause until refreshed</td>
+                    <td>0.94x in week 8 matches the 6-7 week broad-audience fatigue ceiling observed previously</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Subscription L180D Exclude L14D</strong></td>
+                    <td>Hot retention, L180D - L14D exclusion, freq 3.11</td>
+                    <td>Pair creative refresh with a narrower window (e.g. L90D excl L7D)</td>
+                    <td>Chronic frequency 3.11 on a 2,073-reach pool with 343d creative — refresh both audience window and creative</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+        <div class="sub-header">Creative Refresh Priorities</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Set / Campaign</th>
+                    <th>Current Top Creative</th>
+                    <th class="ctr">Days Running</th>
+                    <th class="ctr">Urgency</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Starter Pack (NCE Test + Testing 17/4)</strong></td>
+                    <td>Ad 344, 358, 366, 388 (legacy UGC)</td>
+                    <td class="num ctr">56-87</td>
+                    <td class="ctr"><span class="tag tag-red">High</span></td>
+                    <td>Lead product, fatigued bank driving both below-target campaigns. Produce 3-4 new scent-specific Starter Pack angles — Ad 386 (3.90x, 13d) is the proof template</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Subscription 7D Click</strong></td>
+                    <td>Ad 50, Ad 51 (both 343d)</td>
+                    <td class="num ctr">343</td>
+                    <td class="ctr"><span class="tag tag-red">High</span></td>
+                    <td>Saturated retention audience seeing year-old creative. Pause Ad 50, refresh the bank; keep Ad 51 only while its bounce holds</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Tomato Vine June 2026</strong></td>
+                    <td>Ad 489 Three Wick Tower (normalizing)</td>
+                    <td class="num ctr">10</td>
+                    <td class="ctr"><span class="tag tag-amber">Medium</span></td>
+                    <td>Week-1 heroes normalizing together. Extend bank from 4 to 6-7 creatives to sustain the scale runway</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cook Candles</strong></td>
+                    <td>Ad 465 Founder VO (24d, healthy 2.96x)</td>
+                    <td class="num ctr">24</td>
+                    <td class="ctr"><span class="tag tag-amber">Medium</span></td>
+                    <td>Anchor is healthy but variant Ad 461 degraded. Add 1-2 backup Cook angles so the campaign isn't single-creative dependent</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ocean/Sea Salt</strong></td>
+                    <td>Ad 384 (4.11x healthy), Ad 399 (0.87x)</td>
+                    <td class="num ctr">48</td>
+                    <td class="ctr"><span class="tag tag-amber">Medium</span></td>
+                    <td>Bottom-heavy with social-proof variants; Ad 422 dual-placement burned out. Need a fresh Sea Salt scent-story angle</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 7: CREATIVE & FUNNEL DEEP DIVE (Obsidian) ===================== -->
+    <div class="section-dark" id="s7">
+        <div class="geo-accent" style="right:-80px;bottom:-80px;width:380px;height:380px;"></div>
+        <div class="page-title">Section 07</div>
+        <div class="headline-highlight-dark"><h2>Creative &amp; Funnel <span>Deep Dive</span></h2></div>
+        <div class="section-intro-dark">Ad-level creative performance with fatigue detection and full-funnel conversion analysis.</div>
+
+        <!-- Creative Performance -->
+        <div class="sub-header">Creative Performance</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Name</th>
+                    <th>Ad Set</th>
+                    <th class="ctr">CTR (7d)</th>
+                    <th class="ctr">CTR (Prev)</th>
+                    <th class="ctr">Frequency</th>
+                    <th class="ctr">Days Running</th>
+                    <th class="ctr">Status</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">ROAS</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Ad 465 | Video | Cook Candle | Refill Lead | Founder VO | No</strong></td>
+                    <td>Cook Candles</td>
+                    <td class="num ctr">1.54%</td>
+                    <td class="num ctr">1.36%</td>
+                    <td class="num ctr">1.60</td>
+                    <td class="num ctr">24</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£974</td>
+                    <td class="num ctr">2.96x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 439 | Image | Citronella | Anti-Disposable Refillable | P</strong></td>
+                    <td>Citronella May 2026</td>
+                    <td class="num ctr">1.41%</td>
+                    <td class="num ctr">1.39%</td>
+                    <td class="num ctr">1.40</td>
+                    <td class="num ctr">28</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£596</td>
+                    <td class="num ctr">1.80x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>358 | Video | Starter Pack | Grown-Up Candles | UGC Testimon</strong></td>
+                    <td>New Customer Event Test</td>
+                    <td class="num ctr">1.98%</td>
+                    <td class="num ctr">1.30%</td>
+                    <td class="num ctr">1.28</td>
+                    <td class="num ctr">70</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£395</td>
+                    <td class="num ctr">0.99x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 445 | Image | Citronella | Anti-Disposable Refillable | P</strong></td>
+                    <td>Citronella May 2026</td>
+                    <td class="num ctr">2.08%</td>
+                    <td class="num ctr">2.50%</td>
+                    <td class="num ctr">1.11</td>
+                    <td class="num ctr">28</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£364</td>
+                    <td class="num ctr">2.25x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 474 | Image | Tomato Vine | Three Wick Collab Hero | Life</strong></td>
+                    <td>Tomato Vine June 2026</td>
+                    <td class="num ctr">2.82%</td>
+                    <td class="num ctr">3.43%</td>
+                    <td class="num ctr">1.36</td>
+                    <td class="num ctr">10</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£324</td>
+                    <td class="num ctr">4.43x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 366 | Video | Starter Pack | Buy One You Can Refill | UGC</strong></td>
+                    <td>UGC | 17/3</td>
+                    <td class="num ctr">2.60%</td>
+                    <td class="num ctr">2.23%</td>
+                    <td class="num ctr">1.32</td>
+                    <td class="num ctr">87</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£311</td>
+                    <td class="num ctr">0.66x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 344 | Video | Starter Pack | Beginning Refillable Journey</strong></td>
+                    <td>New Customer Event Test</td>
+                    <td class="num ctr">3.18%</td>
+                    <td class="num ctr">1.66%</td>
+                    <td class="num ctr">1.46</td>
+                    <td class="num ctr">70</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£298</td>
+                    <td class="num ctr">0.55x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 489 | Image | Tomato Vine | Three Wick Tower | Lifestyle </strong></td>
+                    <td>Tomato Vine June 2026</td>
+                    <td class="num ctr">2.60%</td>
+                    <td class="num ctr">2.75%</td>
+                    <td class="num ctr">1.23</td>
+                    <td class="num ctr">10</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£219</td>
+                    <td class="num ctr">2.50x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 399 | Image | Ocean Pott / Sea Salt | Social Proof - Wind</strong></td>
+                    <td>Ocean/Sea Salt</td>
+                    <td class="num ctr">1.61%</td>
+                    <td class="num ctr">0.00%</td>
+                    <td class="num ctr">1.48</td>
+                    <td class="num ctr">48</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£201</td>
+                    <td class="num ctr">0.87x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 485 | Image | Tomato Vine | Fresh Collab IOW Crate | Life</strong></td>
+                    <td>Tomato Vine June 2026</td>
+                    <td class="num ctr">2.44%</td>
+                    <td class="num ctr">1.19%</td>
+                    <td class="num ctr">1.17</td>
+                    <td class="num ctr">10</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£141</td>
+                    <td class="num ctr">1.77x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 422 | Video | Flora UGC | Anti-Disposable | UGC | None | </strong></td>
+                    <td>Ocean/Sea Salt</td>
+                    <td class="num ctr">1.03%</td>
+                    <td class="num ctr">1.66%</td>
+                    <td class="num ctr">1.46</td>
+                    <td class="num ctr">1</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£133</td>
+                    <td class="num ctr">0.83x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 386 | Video | Starter Pack | UGC unboxing + b-roll | What</strong></td>
+                    <td>New Customer Event Test</td>
+                    <td class="num ctr">1.67%</td>
+                    <td class="num ctr">2.03%</td>
+                    <td class="num ctr">1.42</td>
+                    <td class="num ctr">13</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£126</td>
+                    <td class="num ctr">3.90x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>362 | Image | Standard Pott | Social Proof / Scent Quality |</strong></td>
+                    <td>New Customer Event Test</td>
+                    <td class="num ctr">1.66%</td>
+                    <td class="num ctr">0.00%</td>
+                    <td class="num ctr">1.42</td>
+                    <td class="num ctr">70</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£126</td>
+                    <td class="num ctr">0.79x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 344 | Video | Starter Pack | Beginning Refillable Journey</strong></td>
+                    <td>New Customer Event Test</td>
+                    <td class="num ctr">1.54%</td>
+                    <td class="num ctr">1.66%</td>
+                    <td class="num ctr">1.38</td>
+                    <td class="num ctr">70</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£106</td>
+                    <td class="num ctr">0.94x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 366 | Video | Starter Pack | Buy One You Can Refill | UGC</strong></td>
+                    <td>UGC | 17/3</td>
+                    <td class="num ctr">2.76%</td>
+                    <td class="num ctr">2.23%</td>
+                    <td class="num ctr">1.17</td>
+                    <td class="num ctr">87</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£104</td>
+                    <td class="num ctr">2.25x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 388 | Video | Starter Pack | UGC unboxing + refilling + l</strong></td>
+                    <td>Testing 17/4</td>
+                    <td class="num ctr">1.32%</td>
+                    <td class="num ctr">2.03%</td>
+                    <td class="num ctr">1.70</td>
+                    <td class="num ctr">56</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£103</td>
+                    <td class="num ctr">0.66x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 420 | Video | Flora UGC | Seasonal Subscription | UGC | N</strong></td>
+                    <td>Testing 17/4</td>
+                    <td class="num ctr">1.93%</td>
+                    <td class="num ctr">1.72%</td>
+                    <td class="num ctr">1.68</td>
+                    <td class="num ctr">35</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£93</td>
+                    <td class="num ctr">0.96x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 316 | Image | Standard Candle | Warm woody evening candle</strong></td>
+                    <td>Evergreen 2026</td>
+                    <td class="num ctr">1.21%</td>
+                    <td class="num ctr">1.78%</td>
+                    <td class="num ctr">1.62</td>
+                    <td class="num ctr">128</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£88</td>
+                    <td class="num ctr">2.04x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 446 | Image | Citronella | Anti-Disposable Refillable | P</strong></td>
+                    <td>Citronella May 2026</td>
+                    <td class="num ctr">2.19%</td>
+                    <td class="num ctr">1.84%</td>
+                    <td class="num ctr">1.26</td>
+                    <td class="num ctr">28</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£83</td>
+                    <td class="num ctr">2.08x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 421 | Video | Flora UGC | Listicle | UGC | None | OG</strong></td>
+                    <td>Testing 17/4</td>
+                    <td class="num ctr">1.39%</td>
+                    <td class="num ctr">1.66%</td>
+                    <td class="num ctr">1.45</td>
+                    <td class="num ctr">35</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£80</td>
+                    <td class="num ctr">1.55x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 429 | Image | Citronella | Scent Story | Product | None |</strong></td>
+                    <td>Citronella May 2026</td>
+                    <td class="num ctr">1.07%</td>
+                    <td class="num ctr">0.00%</td>
+                    <td class="num ctr">1.31</td>
+                    <td class="num ctr">28</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£78</td>
+                    <td class="num ctr">2.59x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 70 | Image | Static | SeaSalt Starter Kit | Seasalt start</strong></td>
+                    <td>Ocean/Sea Salt</td>
+                    <td class="num ctr">1.55%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.46</td>
+                    <td class="num ctr">1</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£62</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 299 | Video | Starter Pack | artisan made refillable cand</strong></td>
+                    <td>Evergreen 2026</td>
+                    <td class="num ctr">2.53%</td>
+                    <td class="num ctr">2.99%</td>
+                    <td class="num ctr">1.84</td>
+                    <td class="num ctr">139</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£60</td>
+                    <td class="num ctr">4.79x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 367 | Video | Starter Pack | 3 Reasons To Switch | UGC Te</strong></td>
+                    <td>Evergreen 2026</td>
+                    <td class="num ctr">1.64%</td>
+                    <td class="num ctr">2.10%</td>
+                    <td class="num ctr">1.34</td>
+                    <td class="num ctr">88</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£59</td>
+                    <td class="num ctr">1.93x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>365 | Image | Pink Pott | Seasonal / Spring | Review Creativ</strong></td>
+                    <td>New Customer Event Test</td>
+                    <td class="num ctr">1.35%</td>
+                    <td class="num ctr">1.53%</td>
+                    <td class="num ctr">1.91</td>
+                    <td class="num ctr">53</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£50</td>
+                    <td class="num ctr">3.58x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 458 | Video | Cook Candle | Refill Lead | Founder VO | No</strong></td>
+                    <td>Cook Candles</td>
+                    <td class="num ctr">1.22%</td>
+                    <td class="num ctr">2.56%</td>
+                    <td class="num ctr">1.27</td>
+                    <td class="num ctr">24</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£46</td>
+                    <td class="num ctr">2.15x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 497 | Image | Tomato Vine | Studio Hero | Lifestyle | Non</strong></td>
+                    <td>Tomato Vine June 2026</td>
+                    <td class="num ctr">1.62%</td>
+                    <td class="num ctr">2.34%</td>
+                    <td class="num ctr">1.05</td>
+                    <td class="num ctr">10</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£45</td>
+                    <td class="num ctr">2.94x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 51 | Video | Static | Seasonal Subscription | Gardnersnes</strong></td>
+                    <td>Subscription | 7D Click</td>
+                    <td class="num ctr">2.21%</td>
+                    <td class="num ctr">1.71%</td>
+                    <td class="num ctr">2.27</td>
+                    <td class="num ctr">343</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£41</td>
+                    <td class="num ctr">7.29x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 384 | Video | Ocean/Sea Salt Starter Pack | What's in a s</strong></td>
+                    <td>Ocean/Sea Salt</td>
+                    <td class="num ctr">2.29%</td>
+                    <td class="num ctr">1.53%</td>
+                    <td class="num ctr">1.66</td>
+                    <td class="num ctr">48</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£41</td>
+                    <td class="num ctr">4.11x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 382 | Image | Spring Collection | Social Proof - Whole Ho</strong></td>
+                    <td>Testing 17/4</td>
+                    <td class="num ctr">0.87%</td>
+                    <td class="num ctr">1.16%</td>
+                    <td class="num ctr">1.64</td>
+                    <td class="num ctr">56</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£40</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Funnel Breakdown -->
+        <div class="sub-header">Funnel Breakdown</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Level</th>
+                    <th class="ctr">Impressions</th>
+                    <th class="ctr">Link Clicks</th>
+                    <th class="ctr">Link CTR</th>
+                    <th class="ctr">LP Views</th>
+                    <th class="ctr">LP View Rate</th>
+                    <th class="ctr">ATCs</th>
+                    <th class="ctr">ATC Rate</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">Purchase Rate</th>
+                    <th class="ctr">Overall CVR</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Account</strong></td>
+                    <td class="num ctr">344,689</td>
+                    <td class="num ctr">4,316</td>
+                    <td class="num ctr">1.25% <span class="funnel-down">(-1.1%)</span></td>
+                    <td class="num ctr">3,811</td>
+                    <td class="num ctr">88.3% <span class="funnel-down">(-4.3%)</span></td>
+                    <td class="num ctr">679</td>
+                    <td class="num ctr">17.8% <span class="funnel-down">(-21.8%)</span></td>
+                    <td class="num ctr">177</td>
+                    <td class="num ctr">26.1% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">4.10% <span class="funnel-down">(-24.9%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | New Customer Event Te</strong></td>
+                    <td class="num ctr">69,813</td>
+                    <td class="num ctr">985</td>
+                    <td class="num ctr">1.41% <span class="funnel-up">(+23.4%)</span></td>
+                    <td class="num ctr">802</td>
+                    <td class="num ctr">81.4% <span class="funnel-down">(-8.7%)</span></td>
+                    <td class="num ctr">109</td>
+                    <td class="num ctr">13.6% <span class="funnel-down">(-57.7%)</span></td>
+                    <td class="num ctr">24</td>
+                    <td class="num ctr">22.0% <span class="funnel-down">(-3.3%)</span></td>
+                    <td class="num ctr">2.44% <span class="funnel-down">(-62.7%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Cook Candles</strong></td>
+                    <td class="num ctr">57,971</td>
+                    <td class="num ctr">574</td>
+                    <td class="num ctr">0.99% <span class="funnel-up">(+11.0%)</span></td>
+                    <td class="num ctr">540</td>
+                    <td class="num ctr">94.1% <span class="funnel-up">(+1.2%)</span></td>
+                    <td class="num ctr">145</td>
+                    <td class="num ctr">26.9% <span class="funnel-up">(+20.0%)</span></td>
+                    <td class="num ctr">38</td>
+                    <td class="num ctr">26.2% <span class="funnel-down">(-15.7%)</span></td>
+                    <td class="num ctr">6.62% <span class="funnel-up">(+2.3%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Citronella May 2026</strong></td>
+                    <td class="num ctr">55,435</td>
+                    <td class="num ctr">640</td>
+                    <td class="num ctr">1.15% <span class="funnel-down">(-24.0%)</span></td>
+                    <td class="num ctr">580</td>
+                    <td class="num ctr">90.6% <span class="funnel-down">(-6.9%)</span></td>
+                    <td class="num ctr">84</td>
+                    <td class="num ctr">14.5% <span class="funnel-up">(+9.0%)</span></td>
+                    <td class="num ctr">28</td>
+                    <td class="num ctr">33.3% <span class="funnel-up">(+40.5%)</span></td>
+                    <td class="num ctr">4.38% <span class="funnel-up">(+42.5%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Tomato Vine June 2026</strong></td>
+                    <td class="num ctr">68,365</td>
+                    <td class="num ctr">1,265</td>
+                    <td class="num ctr">1.85% <span class="funnel-down">(-14.0%)</span></td>
+                    <td class="num ctr">1,201</td>
+                    <td class="num ctr">94.9% <span class="funnel-down">(-0.9%)</span></td>
+                    <td class="num ctr">192</td>
+                    <td class="num ctr">16.0% <span class="funnel-down">(-21.6%)</span></td>
+                    <td class="num ctr">44</td>
+                    <td class="num ctr">22.9% <span class="funnel-down">(-24.8%)</span></td>
+                    <td class="num ctr">3.48% <span class="funnel-down">(-41.6%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Evergreen 2026</strong></td>
+                    <td class="num ctr">29,133</td>
+                    <td class="num ctr">273</td>
+                    <td class="num ctr">0.94% <span class="funnel-down">(-17.6%)</span></td>
+                    <td class="num ctr">220</td>
+                    <td class="num ctr">80.6% <span class="funnel-down">(-10.2%)</span></td>
+                    <td class="num ctr">68</td>
+                    <td class="num ctr">30.9% <span class="funnel-down">(-4.4%)</span></td>
+                    <td class="num ctr">17</td>
+                    <td class="num ctr">25.0% <span class="funnel-down">(-15.0%)</span></td>
+                    <td class="num ctr">6.23% <span class="funnel-down">(-27.0%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Testing 17/4</strong></td>
+                    <td class="num ctr">21,755</td>
+                    <td class="num ctr">186</td>
+                    <td class="num ctr">0.85% <span class="funnel-down">(-36.7%)</span></td>
+                    <td class="num ctr">145</td>
+                    <td class="num ctr">78.0% <span class="funnel-down">(-3.0%)</span></td>
+                    <td class="num ctr">26</td>
+                    <td class="num ctr">17.9% <span class="funnel-down">(-23.6%)</span></td>
+                    <td class="num ctr">7</td>
+                    <td class="num ctr">26.9% <span class="funnel-up">(+22.4%)</span></td>
+                    <td class="num ctr">3.76% <span class="funnel-down">(-9.3%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Ocean/Sea Salt</strong></td>
+                    <td class="num ctr">19,208</td>
+                    <td class="num ctr">190</td>
+                    <td class="num ctr">0.99% <span class="funnel-up">(+1.9%)</span></td>
+                    <td class="num ctr">161</td>
+                    <td class="num ctr">84.7% <span class="funnel-down">(-5.5%)</span></td>
+                    <td class="num ctr">14</td>
+                    <td class="num ctr">8.7% <span class="funnel-down">(-66.7%)</span></td>
+                    <td class="num ctr">7</td>
+                    <td class="num ctr">50.0% <span class="funnel-up">(+156.3%)</span></td>
+                    <td class="num ctr">3.68% <span class="funnel-down">(-19.4%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Cold & Warm | Roses May 2026</strong></td>
+                    <td class="num ctr">16,569</td>
+                    <td class="num ctr">94</td>
+                    <td class="num ctr">0.57% <span class="funnel-down">(-7.2%)</span></td>
+                    <td class="num ctr">74</td>
+                    <td class="num ctr">78.7% <span class="funnel-down">(-11.1%)</span></td>
+                    <td class="num ctr">18</td>
+                    <td class="num ctr">24.3% <span class="funnel-down">(-51.9%)</span></td>
+                    <td class="num ctr">5</td>
+                    <td class="num ctr">27.8% <span class="funnel-up">(+49.3%)</span></td>
+                    <td class="num ctr">5.32% <span class="funnel-down">(-36.2%)</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Hot | Retention | Subscription | 7D</strong></td>
+                    <td class="num ctr">6,440</td>
+                    <td class="num ctr">109</td>
+                    <td class="num ctr">1.69% <span class="funnel-up">(+72.2%)</span></td>
+                    <td class="num ctr">88</td>
+                    <td class="num ctr">80.7% <span class="funnel-up">(+14.8%)</span></td>
+                    <td class="num ctr">23</td>
+                    <td class="num ctr">26.1% <span class="funnel-up">(+47.0%)</span></td>
+                    <td class="num ctr">7</td>
+                    <td class="num ctr">30.4% <span class="funnel-up">(+21.7%)</span></td>
+                    <td class="num ctr">6.42% <span class="funnel-up">(+105.5%)</span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <div class="footer">
+        <div>Generated by <span class="azure-mark">Kova Commerce</span> -- Weekly Meta Ads Optimizer -- 1-day view, 7-day click</div>
+        <div>Pott Candles -- 2026-06-13</div>
+    </div>
+
+</body>
+</html>

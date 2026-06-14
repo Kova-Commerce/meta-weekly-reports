@@ -1,0 +1,1621 @@
+<!--
+    WEEKLY META ADS OPTIMIZATION REPORT TEMPLATE — KOVA COMMERCE DESIGN SYSTEM
+    ==================================================================
+    Placeholder Convention:
+    - {{PLACEHOLDER_NAME}} = single value replacement (e.g. Pairs Socks)
+    - {{..._CLASS}} = CSS class name (e.g. "up", "down", "neutral", "high", "medium", "low")
+    - REPEAT blocks: <!-- {{REPEAT:BLOCK_NAME}} -- > ... <!-- {{/REPEAT:BLOCK_NAME}} -- >
+      Repeat the enclosed HTML for each item in the data set.
+    - IF blocks: <!-- {{IF:CONDITION}} -- > ... <!-- {{/IF:CONDITION}} -- >
+      Conditionally include the enclosed HTML.
+
+    Design System: Kova Commerce (obsidian/carbon alternating, Montserrat font, Azure #0E86F5 accent)
+    All CSS is self-contained except Google Fonts and Font Awesome CDN links.
+    No data leaves this machine. Report is generated and stored locally only.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Meta Ads Optimization — Pairs Socks — Week of 2026-06-06 — 2026-06-12</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --azure: #0E86F5;
+            --cyan: #22D3EE;
+            --emerald: #34D399;
+            --obsidian: #131316;
+            --carbon: #1A1A1F;
+            --graphite: #262630;
+            --divider: #2A2A30;
+            --text-primary: #EAEAEA;
+            --text-secondary: #888888;
+            --text-muted: #555555;
+            --azure-bg: rgba(14,134,245,0.12);
+            --cyan-bg: rgba(34,211,238,0.12);
+            --emerald-bg: rgba(52,211,153,0.12);
+            --muted-bg: rgba(136,136,136,0.10);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            background: var(--obsidian);
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* === HERO === */
+        .hero {
+            min-height: 100vh;
+            background: var(--obsidian);
+            padding: 80px 80px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .hero .geo { position: absolute; right: -120px; bottom: -120px; width: 500px; height: 500px; border: 2px solid rgba(14,134,245,0.08); border-radius: 50%; }
+        .hero .geo2 { position: absolute; right: -40px; bottom: -40px; width: 340px; height: 340px; border: 2px solid rgba(14,134,245,0.05); border-radius: 50%; }
+        .brand-tag {
+            font-size: 13px; color: var(--azure); text-transform: uppercase; letter-spacing: 3px;
+            border: 1px solid var(--azure); padding: 8px 20px; border-radius: 20px;
+            display: inline-block; margin-bottom: 32px; font-weight: 600;
+        }
+        .hero h1 { font-size: 64px; font-weight: 800; color: white; line-height: 1.08; max-width: 900px; margin-bottom: 24px; letter-spacing: 0.02em; }
+        .hero h1 span { color: var(--azure); }
+        .hero .subtitle { font-size: 22px; color: var(--text-secondary); font-weight: 400; border-left: 4px solid var(--azure); padding-left: 30px; max-width: 600px; margin-bottom: 40px; }
+        .hero .meta { display: flex; gap: 24px; flex-wrap: wrap; font-size: 13px; color: rgba(255,255,255,0.45); }
+        .hero .meta span { color: rgba(255,255,255,0.85); }
+        .hero .meta .sep { color: rgba(255,255,255,0.2); }
+        .hero .kc-monogram {
+            position: absolute; top: 40px; right: 60px;
+            width: 48px; height: 48px; border-radius: 9px;
+            background: #0D0D14; border: 1px solid rgba(34,211,238,0.10);
+            display: flex; align-items: center; justify-content: center;
+            font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 21px;
+            background: linear-gradient(135deg, var(--azure), var(--cyan));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* === SECTION DIVIDER === */
+        .section-divider { height: 4px; background: linear-gradient(90deg, var(--azure) 0%, transparent 100%); }
+
+        /* === OBSIDIAN SECTION === */
+        .section-dark {
+            background: var(--obsidian);
+            padding: 80px 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* === CARBON SECTION === */
+        .section-light {
+            background: var(--carbon);
+            padding: 80px 80px;
+        }
+
+        /* === SECTION HEADERS === */
+        .page-title { font-size: 14px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 3px; font-weight: 600; margin-bottom: 12px; }
+        .section-light .page-title { color: var(--text-muted); }
+        .headline-highlight-dark h2 { font-size: 40px; font-weight: 800; color: white; margin-bottom: 12px; letter-spacing: 0.04em; }
+        .headline-highlight-dark h2 span { color: var(--azure); }
+        .headline-highlight { display: inline-block; border-bottom: 3px solid var(--azure); padding-bottom: 6px; margin-bottom: 36px; }
+        .headline-highlight h2 { font-size: 32px; font-weight: 800; color: var(--text-primary); margin: 0; letter-spacing: 0.04em; }
+        .section-intro-dark { font-size: 17px; color: var(--text-secondary); margin-bottom: 36px; max-width: 700px; }
+        .section-intro-light { font-size: 17px; color: var(--text-secondary); margin-bottom: 36px; max-width: 700px; }
+
+        /* === KPI CARDS === */
+        .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-bottom: 24px; }
+        .kpi-grid-secondary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 48px; }
+        .kpi-card {
+            background: var(--graphite);
+            border-top: 5px solid var(--azure);
+            padding: 28px 24px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .section-light .kpi-card { background: var(--divider); }
+        .kpi-value { font-size: 36px; font-weight: 800; color: var(--azure); line-height: 1.1; }
+        .kpi-label { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; color: var(--text-muted); font-weight: 600; margin-top: 6px; }
+        .kpi-change { font-size: 14px; font-weight: 600; margin-top: 8px; }
+        .kpi-change.up { color: var(--emerald); }
+        .kpi-change.down { color: var(--text-secondary); }
+        .kpi-change.neutral { color: var(--text-muted); }
+
+        /* === SUMMARY CARDS === */
+        .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 48px; }
+        .summary-card { padding: 28px; border-radius: 8px; }
+        .summary-card.improved { background: var(--graphite); border-top: 5px solid var(--emerald); }
+        .summary-card.worsened { background: var(--graphite); border-top: 5px solid var(--text-secondary); }
+        .section-light .summary-card.improved { background: var(--divider); }
+        .section-light .summary-card.worsened { background: var(--divider); }
+        .summary-card h4 { font-size: 14px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 16px; }
+        .summary-card.improved h4 { color: var(--emerald); }
+        .summary-card.worsened h4 { color: var(--text-secondary); }
+        .summary-card ul { list-style: none; padding: 0; }
+        .summary-card li { font-size: 14px; color: var(--text-secondary); padding: 6px 0 6px 20px; position: relative; border-bottom: 1px solid var(--divider); }
+        .summary-card li:last-child { border-bottom: none; }
+        .summary-card.improved li::before { content: '+'; position: absolute; left: 0; color: var(--emerald); font-weight: 700; }
+        .summary-card.worsened li::before { content: '\2212'; position: absolute; left: 0; color: var(--text-secondary); font-weight: 700; }
+
+        /* === TABLES === */
+        .qt-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 16px 0 24px; }
+        .qt-table th {
+            background: var(--obsidian); color: var(--azure); text-transform: uppercase; letter-spacing: 1.5px;
+            font-size: 12px; font-weight: 600; padding: 14px 18px; border-bottom: 2px solid var(--azure); text-align: left;
+        }
+        .qt-table td { padding: 14px 18px; border-bottom: 1px solid var(--divider); color: var(--text-secondary); vertical-align: top; }
+        .qt-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+        .qt-table td strong { color: var(--azure); }
+        .qt-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+        .qt-table td.ctr, .qt-table th.ctr { text-align: center; }
+
+        .section-light .qt-table th { background: var(--carbon); }
+        .section-light .qt-table td { border-bottom-color: var(--graphite); color: var(--text-secondary); }
+        .section-light .qt-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+        .section-light .qt-table td strong { color: var(--azure); }
+
+        /* === TAGS === */
+        .tag {
+            display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 1px; padding: 3px 10px; border-radius: 3px;
+        }
+        .tag-green { background: var(--emerald-bg); color: var(--emerald); }
+        .tag-red { background: var(--muted-bg); color: var(--text-secondary); }
+        .tag-amber { background: var(--cyan-bg); color: var(--cyan); }
+        .tag-blue { background: var(--azure-bg); color: var(--azure); }
+
+        /* === LEVEL BADGES === */
+        .tag-campaign { background: var(--azure-bg); color: var(--azure); }
+        .tag-adset { background: var(--cyan-bg); color: var(--cyan); }
+        .tag-ad { background: var(--muted-bg); color: var(--text-secondary); }
+
+        /* === SATURATION CELL HIGHLIGHTING === */
+        td.sat-warn { color: var(--cyan); font-weight: 600; }
+        td.sat-danger { color: var(--azure); font-weight: 600; }
+
+        /* === WIN CARDS === */
+        .win-card {
+            display: flex; gap: 16px; padding: 20px 24px;
+            background: rgba(52,211,153,0.06); border-left: 4px solid var(--emerald);
+            margin-bottom: 12px; border-radius: 6px;
+        }
+        .win-icon { font-size: 22px; color: var(--emerald); flex-shrink: 0; }
+        .win-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; }
+        .win-detail { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
+        .win-detail strong { color: var(--azure); }
+
+        /* === CHANGE GROUPS === */
+        .change-group { border: 1px solid var(--graphite); margin-bottom: 10px; overflow: hidden; border-radius: 6px; }
+        .change-group summary {
+            font-size: 14px; font-weight: 600; padding: 14px 20px; cursor: pointer;
+            background: var(--graphite); color: var(--text-primary); list-style: none; display: flex; align-items: center; gap: 10px;
+        }
+        .change-group summary::-webkit-details-marker { display: none; }
+        .change-group summary::before { content: '\25B8'; font-size: 10px; color: var(--azure); transition: transform 0.15s; display: inline-block; }
+        .change-group[open] summary::before { transform: rotate(90deg); }
+        .change-group[open] summary { border-bottom: 1px solid var(--divider); }
+        .change-count { font-size: 11px; font-weight: 600; background: var(--azure); color: white; padding: 2px 8px; border-radius: 10px; margin-left: auto; }
+        .change-list { padding: 0; }
+        .change-row { display: grid; grid-template-columns: 80px 1fr; gap: 10px; padding: 10px 20px; border-bottom: 1px solid var(--divider); font-size: 14px; color: var(--text-secondary); }
+        .change-row:last-child { border-bottom: none; }
+        .change-date { font-size: 13px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+        .change-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+        .section-light .change-group { border-color: var(--graphite); }
+        .section-light .change-group summary { background: var(--divider); color: var(--text-primary); }
+        .section-light .change-group summary::before { color: var(--azure); }
+        .section-light .change-count { background: var(--azure); color: white; }
+        .section-light .change-row { border-bottom-color: var(--graphite); color: var(--text-secondary); }
+
+        /* === PROBLEM CARDS === */
+        .problem-card { padding: 20px 24px; margin-bottom: 12px; border-left: 5px solid; border-radius: 6px; }
+        .problem-card.high { background: var(--azure-bg); border-color: var(--azure); }
+        .problem-card.medium { background: var(--cyan-bg); border-color: var(--cyan); }
+        .problem-card.low { background: var(--muted-bg); border-color: var(--text-muted); }
+        .problem-severity { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 4px; }
+        .problem-card.high .problem-severity { color: var(--azure); }
+        .problem-card.medium .problem-severity { color: var(--cyan); }
+        .problem-card.low .problem-severity { color: var(--text-muted); }
+        .problem-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+        .problem-detail { font-size: 14px; color: var(--text-secondary); }
+        .problem-detail strong { color: var(--azure); }
+
+        /* === RECOMMENDATION CARDS === */
+        .rec-card { display: grid; grid-template-columns: 56px 1fr; gap: 0; border: 1px solid var(--graphite); overflow: hidden; margin-bottom: 12px; border-radius: 6px; }
+        .rec-priority {
+            display: flex; align-items: center; justify-content: center;
+            font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+            color: white; writing-mode: vertical-lr; text-orientation: mixed; transform: rotate(180deg);
+        }
+        .rec-priority.high { background: var(--azure); }
+        .rec-priority.medium { background: var(--cyan); }
+        .rec-priority.low { background: var(--text-muted); }
+        .rec-body { padding: 16px 20px; background: var(--graphite); }
+        .rec-type { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 4px; }
+        .rec-type.offensive { color: var(--emerald); }
+        .rec-type.defensive { color: var(--text-secondary); }
+        .rec-title { font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+        .rec-detail { font-size: 14px; color: var(--text-secondary); margin-bottom: 6px; }
+        .rec-detail strong { color: var(--azure); }
+        .rec-impact { font-size: 13px; color: var(--text-muted); font-style: italic; }
+        .section-light .rec-card { border-color: var(--graphite); }
+        .section-light .rec-body { background: var(--divider); }
+
+        /* === SUB-HEADER === */
+        .sub-header { font-size: 22px; font-weight: 700; color: var(--text-primary); margin: 36px 0 16px 0; padding-bottom: 8px; border-bottom: 2px solid var(--azure); display: inline-block; }
+
+        /* === HIGHLIGHT === */
+        .hl { background: rgba(14,134,245,0.15); padding: 1px 5px; font-weight: 600; color: var(--azure); border-radius: 2px; }
+
+        /* === MATCH BADGE === */
+        .match-badge { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 3px; background: var(--graphite); color: var(--text-secondary); }
+
+        /* === GEO ACCENT === */
+        .geo-accent { position: absolute; border: 2px solid rgba(14,134,245,0.06); border-radius: 50%; }
+
+        /* === TOC === */
+        .toc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 40px; margin-top: 20px; }
+        .toc-item { display: flex; align-items: center; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--divider); font-size: 15px; color: var(--text-secondary); text-decoration: none; }
+        .toc-item:hover { color: var(--azure); }
+        .toc-num { color: var(--azure); font-weight: 700; font-size: 14px; min-width: 28px; }
+
+        /* === FUNNEL DIRECTION INDICATORS === */
+        .funnel-up { color: var(--emerald); font-weight: 600; }
+        .funnel-down { color: var(--text-secondary); font-weight: 600; }
+        .funnel-flat { color: var(--text-muted); }
+
+        /* === FOOTER === */
+        .footer {
+            padding: 32px 80px; background: var(--obsidian); border-top: 2px solid var(--divider);
+            font-size: 13px; color: var(--text-muted); display: flex; justify-content: space-between; align-items: center;
+        }
+        .footer .azure-mark { color: var(--azure); font-weight: 600; }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 900px) {
+            .hero { padding: 60px 30px; }
+            .hero h1 { font-size: 36px; }
+            .section-dark, .section-light { padding: 50px 30px; }
+            .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+            .kpi-grid-secondary { grid-template-columns: 1fr; }
+            .summary-grid { grid-template-columns: 1fr; }
+            .toc-grid { grid-template-columns: 1fr; }
+            .rec-card { grid-template-columns: 1fr; }
+            .rec-priority { writing-mode: horizontal-tb; transform: none; padding: 8px 16px; }
+            .footer { padding: 32px 30px; flex-direction: column; gap: 8px; text-align: center; }
+        }
+
+        @media print {
+            body { background: #131316; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .hero { min-height: auto; }
+            .card { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===================== HERO ===================== -->
+    <div class="hero">
+        <div class="geo"></div>
+        <div class="geo2"></div>
+        <div class="kc-monogram">KC</div>
+        <div class="brand-tag">Weekly Optimization</div>
+        <h1>Pairs Socks<br><span>Performance Report</span></h1>
+        <div class="subtitle">Week of 2026-06-06 — 2026-06-12</div>
+        <div class="meta">
+            <span>Account: act_783507395563479</span><span class="sep">|</span>
+            <span>Target ROAS: 2x</span><span class="sep">|</span>
+            <span>Attribution: 1-day view, 7-day click</span><span class="sep">|</span>
+            <span>Run Type: Weekly analysis (read-only)</span>
+        </div>
+    </div>
+
+    <!-- ===================== SECTION DIVIDER ===================== -->
+    <div class="section-divider"></div>
+
+    <!-- ===================== TOC (Obsidian) ===================== -->
+    <div class="section-dark" style="padding-bottom:48px;">
+        <div class="page-title">Contents</div>
+        <div class="headline-highlight-dark"><h2>Report <span>Overview</span></h2></div>
+        <div class="toc-grid">
+            <a class="toc-item" href="#s1"><span class="toc-num">01</span> Performance Summary</a>
+            <a class="toc-item" href="#s5"><span class="toc-num">05</span> Recommended Actions</a>
+            <a class="toc-item" href="#s2"><span class="toc-num">02</span> Wins &amp; What's Working</a>
+            <a class="toc-item" href="#s6"><span class="toc-num">06</span> Exact Change Recommendations</a>
+            <a class="toc-item" href="#s3"><span class="toc-num">03</span> Account Changes</a>
+            <a class="toc-item" href="#s7"><span class="toc-num">07</span> Creative &amp; Funnel Deep Dive</a>
+            <a class="toc-item" href="#s4"><span class="toc-num">04</span> Problems Identified</a>
+            <a class="toc-item" href="#" style="visibility:hidden;"></a>
+        </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 1: PERFORMANCE SUMMARY (Obsidian) ===================== -->
+    <div class="section-dark" id="s1">
+        <div class="geo-accent" style="right:-100px;top:-100px;width:400px;height:400px;"></div>
+        <div class="page-title">Section 01</div>
+        <div class="headline-highlight-dark"><h2>Performance <span>Summary</span></h2></div>
+        <div class="section-intro-dark">Key metrics for the trailing 7 days compared to the prior period, using 1-day view, 7-day click attribution.</div>
+
+        <!-- Primary KPI Cards -->
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-value">£842</div>
+                <div class="kpi-label">Spend</div>
+                <div class="kpi-change up">+26.3% vs prior 7d</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">36</div>
+                <div class="kpi-label">Purchases</div>
+                <div class="kpi-change down">-10.0% vs prior 7d</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">£1,624</div>
+                <div class="kpi-label">Purchase Value</div>
+                <div class="kpi-change down">-4.3% vs prior 7d</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">1.93x</div>
+                <div class="kpi-label">ROAS</div>
+                <div class="kpi-change down">-24.3% vs prior 7d</div>
+            </div>
+        </div>
+
+        <!-- Secondary KPI Cards -->
+        <div class="kpi-grid-secondary">
+            <div class="kpi-card">
+                <div class="kpi-value">£8.71</div>
+                <div class="kpi-label">CPM</div>
+                <div class="kpi-change down">+7.4% vs prior 7d</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-value">2.06</div>
+                <div class="kpi-label">Frequency</div>
+                <div class="kpi-change up">-30.3% vs prior 7d</div>
+            </div>
+        </div>
+
+        <!-- Improved / Needs Attention -->
+        <div class="summary-grid">
+            <div class="summary-card improved">
+                <h4><i class="fas fa-arrow-up" style="margin-right:8px;"></i>Improved</h4>
+                <ul>
+                    
+                    <li>Account frequency 2.95 → 2.06 (-30.3%) with reach +68.8% to 47,005 — saturation fully cleared, 3rd consecutive clean week (zero alerts)</li>
+                    
+                    <li>Post Rebrand Evergreen ROAS 2.16x → 2.56x (+18.6%) on £350, 14 purchases, frequency 1.44 — strongest core campaign</li>
+                    
+                    <li>Manual Bids frequency 3.51 → 2.13 (-1.38 absolute), reach +39.1% — audience pressure released while still holding 2.38x (above target), £14.02 CPA</li>
+                    
+                    <li>Ad 258 hero SUSTAINED, not a one-week peak: 2.29x → 2.81x ROAS (+22.7%), 13 purchases, CTR 2.02% → 2.39% (+18.2%) — now a durable account anchor</li>
+                    
+                    <li>Purchase rate from ATC 14.1% → 14.5% (+2.3%) — the ATC → Purchase stage that broke last week stabilized</li>
+                    
+                    <li>Account CTR 1.10% → 1.12% (+1.0%); Link CTR +5.1% to 0.86%</li>
+                    
+                    <li>Ad 205 still converting at 218 days: 10 purchases, 2.54x ROAS on £145 — aged but proven, keep</li>
+                    
+                    <li>Ad 194 (alpaca static, 219d) printed 3 purchases at 3.14x — validates selective-keep over cohort pause</li>
+                    
+                    <li>Father's Day creative refresh: ~20 fresh Father's Day ads (283-305) entered rotation — expands the aging creative bank</li>
+                    
+                    <li>Father's Day | Manual Bids variant hit 2.78x ROAS in its brief run — the best-performing Father's Day execution</li>
+                    
+                </ul>
+            </div>
+            <div class="summary-card worsened">
+                <h4><i class="fas fa-arrow-down" style="margin-right:8px;"></i>Needs Attention</h4>
+                <ul>
+                    
+                    <li>Account ROAS 2.55x → 1.93x (-24.3%) — FIRST week below the 2.0x target in 5 weeks</li>
+                    
+                    <li>CPA £16.68 → £23.40 (+40.3%) — spend +26.3% but purchases -10.0%</li>
+                    
+                    <li>Father's Day | Cold/Warm launched at 0.13x ROAS on £168 (£80/day), 1 purchase, link CTR 0.57% — single biggest drag on the account</li>
+                    
+                    <li>Father's Day | Retention 0.66x ROAS on £42, 1 purchase — poor but small/early</li>
+                    
+                    <li>ATC rate 48.4% → 36.4% (-24.7%) — LP → ATC leak reopened as lower-intent Father's Day traffic diluted mid-funnel</li>
+                    
+                    <li>Overall CVR 5.93% → 4.32% (-27.2%)</li>
+                    
+                    <li>Manual Bids ROAS 2.96x → 2.38x (-19.5%) and delivered less (£324 → £266) — budget reallocated to Father's Day</li>
+                    
+                    <li>CPM £8.11 → £8.71 (+7.4%) — auction pressure continues</li>
+                    
+                    <li>Ad 257 fully dead: 0 purchases, ROAS collapsed to 0 (was 1.96x) — still in rotation at 98d (2nd week of pause rec)</li>
+                    
+                    <li>Ad 208 rebound REVERSED: 6.82x → 0 ROAS, 6 → 0 purchases at 197d — last week's print was temporary</li>
+                    
+                    <li>Video Seasonal Ads 261/264 (97d) collapsed to 0 purchases — genuine fatigue cliff now reached</li>
+                    
+                    <li>Summer Batch 1 (Ads 273-282) under-delivered — most barely spent as budget went to Father's Day; the creative test stalled</li>
+                    
+                </ul>
+            </div>
+        </div>
+
+        <!-- Top Campaigns Table -->
+        <div class="sub-header">Top Campaigns by Spend</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Campaign</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">Value</th>
+                    <th class="ctr">ROAS</th>
+                    <th>vs Target</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">£350</td>
+                    <td class="num ctr">14</td>
+                    <td class="num ctr">£894</td>
+                    <td class="num ctr">2.56x</td>
+                    <td><span class="tag tag-green">2.56x vs 2x</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Evergreen | Manual Bids</td>
+                    <td class="num ctr">£266</td>
+                    <td class="num ctr">19</td>
+                    <td class="num ctr">£635</td>
+                    <td class="num ctr">2.38x</td>
+                    <td><span class="tag tag-green">2.38x vs 2x</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">£168</td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">£22</td>
+                    <td class="num ctr">0.13x</td>
+                    <td><span class="tag tag-red">0.13x vs 2x</span></td>
+                </tr>
+                
+                <tr>
+                    <td>CS | Sales | Hot | Retention | Father's Day</td>
+                    <td class="num ctr">£42</td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">£28</td>
+                    <td class="num ctr">0.66x</td>
+                    <td><span class="tag tag-red">0.66x vs 2x</span></td>
+                </tr>
+                
+                <tr>
+                    <td>Father's Day 2026 | Manual Bids</td>
+                    <td class="num ctr">£17</td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">£46</td>
+                    <td class="num ctr">2.78x</td>
+                    <td><span class="tag tag-green">2.78x vs 2x</span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Underperforming Campaigns -->
+        <div class="sub-header">Underperforming Campaigns</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin:8px 0 16px; font-size:12px; color:var(--text-muted);">
+            <div><span class="tag tag-red">Pause</span> Zero purchases, consistent</div>
+            <div><span class="tag tag-amber">Declining</span> Was at/near target, now worsening</div>
+            <div><span class="tag tag-amber">Investigate</span> High spend, well above target</div>
+            <div><span class="tag tag-amber">Evaluate</span> Some purchases but above target</div>
+            <div><span class="tag tag-blue">Monitor</span> Low spend, watch for now</div>
+        </div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Campaign</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">ROAS (Prev)</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">£168</td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">0.13x (new)</td>
+                    <td><span class="tag tag-red">New — At Risk</span></td>
+                </tr>
+                
+                <tr>
+                    <td>CS | Sales | Hot | Retention | Father's Day</td>
+                    <td class="num ctr">£42</td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">0.66x (new)</td>
+                    <td><span class="tag tag-amber">New — Watch</span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Frequency & Saturation Alerts -->
+        <div class="sub-header">Frequency &amp; Saturation Alerts</div>
+        <p class="section-intro-dark" style="margin-bottom:16px;">All campaigns within normal frequency and saturation ranges this week — 3rd consecutive clean run. Account frequency 2.06 (well under 3.0), reach +68.8%. Manual Bids campaign frequency dropped to 2.13 (from 3.51) and Post Rebrand to 1.44. The new Father's Day audiences added fresh reach. 30-day frequency still 3.78 (structural, aging out).</p>
+
+        
+        <p style="color: var(--text-muted); font-style: italic; font-size: 14px;">All campaigns within normal frequency and saturation ranges this week.</p>
+        
+
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 2: WINS (Carbon) ===================== -->
+    <div class="section-light" id="s2">
+        <div class="page-title">Section 02</div>
+        <div class="headline-highlight"><h2>Wins &amp; What's Working</h2></div>
+        <div class="section-intro-light">The account headline ROAS dipped to 1.93x — first week below 2.0x in 5 — but the miss is concentrated entirely in the two brand-new Father's Day campaigns (£226, 0.42x blended, ~1.5 days old). The core evergreen engine held 2.48x: Post Rebrand improved to 2.56x (+18.6%) and Manual Bids stayed above target at 2.38x. Saturation fully cleared (frequency 2.06, reach +68.8%, 3rd clean week). Ad 258 is now a durable anchor, not a one-week peak.</div>
+
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Core evergreen engine held 2.48x ROAS — the target miss is a Father's Day launch artifact, not structural decline</div>
+                <div class="win-detail">Excluding the two brand-new Father's Day campaigns, Post Rebrand Evergreen + Manual Bids delivered <strong>£1,529 on £616 = 2.48x blended ROAS</strong> with 33 purchases. The Father's Day launches (£226, 3 purchases, 0.42x blended) are ~1.5 days old with immature attribution — they pulled the account headline to 1.93x but the working engine is intact.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Saturation fully cleared: frequency 2.06, reach +68.8% to 47,005 — 3rd consecutive clean week</div>
+                <div class="win-detail">Zero frequency or saturation alerts. <strong>Manual Bids frequency dropped to 2.13</strong> (from 3.51), Post Rebrand to 1.44. The chronic Manual Bids saturation that forced the £441 → £252 cut cycle in May has stayed cleared. The new Father's Day audiences also added fresh reach (+68.8%). This is the cleanest the auction surface has looked all quarter.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Ad 258 is now a durable anchor, not a one-week peak: 2.81x ROAS, 13 purchases, CTR +18.2%</div>
+                <div class="win-detail">Two weeks ago last optimizer recommended pausing Ad 258. Instead it rebounded, and this week it <strong>held 2.81x with 13 purchases on £286</strong> and CTR climbing to 2.39%. The Social Proof / Testimonial format remains the account's most reliable hero pattern. At 98d it is approaching the 85-92d fatigue window observed for this family — but it is still printing.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Post Rebrand Evergreen improved to 2.56x (+18.6%) on a held £50/day budget</div>
+                <div class="win-detail">Last week's "hold at £50/day" call was correct — <strong>14 purchases on £350 at £24.98 CPA, ROAS up to 2.56x</strong>. Frequency a fresh 1.44, link CTR 1.83% — high-intent audience converting efficiently. Carried by Ad 258 and the aged-but-proven static converters.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Aged converters keep printing: Ad 205 (218d) 10 purchases at 2.54x, Ad 194 (219d) 3 purchases at 3.14x</div>
+                <div class="win-detail">The repeated lesson holds — <strong>do not pause aged statics on age/CTR signal alone</strong>. Ad 205 returned 10 purchases on £145 despite 218 days and a -35% ROAS move; Ad 194 quietly delivered 3 purchases at 3.14x. Selective pruning (by per-ad ROAS) continues to beat cohort pauses in this account.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">ATC → Purchase stage stabilized: purchase rate 14.5% (+2.3%)</div>
+                <div class="win-detail">Last week's new friction stage (ATC → Purchase) recovered. The remaining funnel softness moved back up to LP → ATC, and that is concentrated in the low-intent Father's Day traffic (Father's Day Cold/Warm ATC rate just 25.7% vs Manual Bids' 51.8%). The core campaigns' bottom funnel is healthy.</div>
+            </div>
+        </div>
+        
+        <div class="win-card">
+            <div class="win-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="win-title">Father's Day creative refresh adds ~20 fresh ads to an aging bank</div>
+                <div class="win-detail">Ads 283-305 (Father's Day 2026 Studio, Image + Video) entered rotation. Combined with Summer Batch 1, this is the most new creative the account has had in market in a single month. <strong>Directly addresses the "creative bank aging faster than refresh cadence" known issue</strong> — though all are unproven and the Father's Day audience execution is the open question.</div>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 3: ACCOUNT CHANGES (Obsidian) ===================== -->
+    <div class="section-dark" id="s3">
+        <div class="geo-accent" style="left:-80px;bottom:-80px;width:350px;height:350px;"></div>
+        <div class="page-title">Section 03</div>
+        <div class="headline-highlight-dark"><h2>Account <span>Changes</span></h2></div>
+        <div class="section-intro-dark">2 new campaigns launched 2026-06-11: Father's Day | Cold/Warm (£80/day) and Father's Day | Retention (£20/day), plus 4 new ad sets. A third Father's Day execution (Manual Bids variant, 2.78x) ran briefly and is now paused. Active campaign count rose 2 → 4. This is the manager's seasonal Father's Day push — fresh creative (Ads 283-305) but an unproven cold audience execution that pulled the account below target this week.</div>
+
+        
+
+        
+        
+        <details class="change-group">
+            <summary>New Campaigns <span class="change-count">2</span></summary>
+            <div class="change-list">
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-11</div>
+                    <div>CS | Sales | Hot | Retention | Father's Day: NEW campaign, status ACTIVE, budget £20/day
+                        <div class="change-meta">Detected by structure comparison vs prior run</div>
+                    </div>
+                </div>
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-11</div>
+                    <div>Purchases | Father's Day 2026: NEW campaign, status ACTIVE, budget £80/day
+                        <div class="change-meta">Detected by structure comparison vs prior run</div>
+                    </div>
+                </div>
+                
+            </div>
+        </details>
+        
+        <details class="change-group">
+            <summary>New Ad Sets <span class="change-count">1</span></summary>
+            <div class="change-list">
+                
+                <div class="change-row">
+                    <div class="change-date">2026-06-11</div>
+                    <div>Father's Day ad sets: 4 new ad sets activated (Father's Day | New Customer / Existing Customer across the Father's Day campaigns)
+                        <div class="change-meta">Detected by structure comparison vs prior run</div>
+                    </div>
+                </div>
+                
+            </div>
+        </details>
+        
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 4: PROBLEMS (Carbon) ===================== -->
+    <div class="section-light" id="s4">
+        <div class="page-title">Section 04</div>
+        <div class="headline-highlight"><h2>Problems Identified</h2></div>
+        <div class="section-intro-light">3 HIGH, 6 MEDIUM, 2 LOW. Primary risk: the Father's Day | Cold/Warm campaign launched at 0.13x ROAS on £80/day with a weak 0.57% link CTR, dragging the account to 1.93x. Ad 257 is fully dead and still running (2nd week of pause rec). The ATC-rate leak reopened via low-intent Father's Day traffic, and the Summer Batch 1 creative test stalled for lack of budget.</div>
+
+        
+        <div class="problem-card high">
+            <div class="problem-severity">high</div>
+            <div class="problem-title">Account ROAS below target for the first time in 5 weeks: 1.93x (-24.3%)</div>
+            <div class="problem-detail">The 4-week streak above 2.0x ended. <strong>The entire miss is attributable to the two new Father's Day campaigns</strong> (£226 spend, 0.42x blended). Core engine is 2.48x. This is a launch-timing artifact — but it is real spend at a loss this week, and the Father's Day execution needs a hard checkpoint before the £80/day Cold/Warm campaign compounds the drag.</div>
+        </div>
+        
+        <div class="problem-card high">
+            <div class="problem-severity">high</div>
+            <div class="problem-title">Father's Day | Cold/Warm launched weak: 0.13x ROAS, £168 spend, link CTR 0.57%</div>
+            <div class="problem-detail">Highest-risk item. At £80/day it is the biggest new spend and the worst performer (1 purchase on £168). Even allowing for ~1.5 days of attribution lag, the <strong>link CTR of 0.57% (vs 0.86% account) signals a weak creative/audience match</strong>, and the ATC rate of 25.7% confirms low-intent traffic. Seasonal angles have worked historically in this account (Spring Sale hit 4.33x) — so the angle can convert, but this execution is underperforming early.</div>
+        </div>
+        
+        <div class="problem-card high">
+            <div class="problem-severity">high</div>
+            <div class="problem-title">Ad 257 (Social Proof Testimonial, 98d) fully dead — still running after last week's pause rec</div>
+            <div class="problem-detail"><strong>0 purchases, ROAS collapsed to 0 (was 1.96x), CTR 0.59%</strong> on £8 spend. This was a HIGH-priority pause last week and was not actioned. Unlike Ad 258 (which rebounded), Ad 257's signals are uniformly and persistently broken across two weeks. Pause now and route the slot to a fresh Social Proof variant.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">medium</div>
+            <div class="problem-title">ATC rate dropped -24.7% to 36.4% — LP → ATC leak reopened</div>
+            <div class="problem-detail">The mid-funnel leak that we thought had stabilized reappeared, driven by Father's Day traffic. <strong>Father's Day Cold/Warm ATC rate is just 25.7%</strong> against Manual Bids' 51.8% and Post Rebrand's 31.7%. If the leak is isolated to Father's Day it resolves when the season ends; if it bleeds into the core campaigns next week it warrants a Shopify product-page cross-check.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">medium</div>
+            <div class="problem-title">Manual Bids cooled to 2.38x (-19.5%) and delivered less (£324 → £266)</div>
+            <div class="problem-detail">Still above target, but budget was diverted to Father's Day so delivery fell -18%. <strong>The good news: frequency dropped to 2.13</strong> (from 3.51) and reach grew +39% — the campaign has audience headroom again. The cooling is partly a creative-supply issue (Summer Batch 1 didn't get budget to validate).</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">medium</div>
+            <div class="problem-title">Father's Day | Retention 0.66x — poor, but small and early</div>
+            <div class="problem-detail">£42 on £20/day, 1 purchase. Less concerning than Cold/Warm given the lower budget, but it is a hot/retention audience that should convert faster than cold prospecting — the 0.66x is below where a retention campaign should sit even at 1.5 days. Include in the Father's Day checkpoint.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">medium</div>
+            <div class="problem-title">Genuine creative deaths confirmed: Ad 208 (197d) and video Seasonal Ads 261/264 (97d)</div>
+            <div class="problem-detail">Ad 208's 6.82x print last week reversed to <strong>0 purchases, ROAS 0</strong> — that rebound was temporary. Video Seasonal Ads 261, 264, 259, 260 (97d) are now at 0 purchases across multiple weeks — the 80-90d fatigue cliff for this format has been reached. These are now true pause candidates (distinct from Ad 205/194, which still convert).</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">medium</div>
+            <div class="problem-title">Summer Batch 1 creative test stalled — budget went to Father's Day instead</div>
+            <div class="problem-detail">The 10 ads launched 2026-06-04 needed real delivery to validate; instead most barely spent this week. Ad 273 shows 14.73x on £2 (too small to call), Ad 278 dropped to 1.51x with CTR -71%. <strong>The creative-aging structural risk is unaddressed until this test gets budget</strong> — currently the only proven heroes (Ad 258, 205) are 98-218 days old.</div>
+        </div>
+        
+        <div class="problem-card medium">
+            <div class="problem-severity">medium</div>
+            <div class="problem-title">CPM up +7.4% to £8.71 — auction pressure continues</div>
+            <div class="problem-detail">Account CPM keeps climbing. Post Rebrand runs a premium £13.29 CPM (high-intent retargeting pool), Manual Bids a cheaper £5.65. Outside the account's control but it compresses the efficiency ceiling, especially for new cold Father's Day prospecting.</div>
+        </div>
+        
+        <div class="problem-card low">
+            <div class="problem-severity">low</div>
+            <div class="problem-title">30-day frequency still elevated at 3.78</div>
+            <div class="problem-detail">7-day frequency is clean (2.06) but the 30-day horizon remains above 3.0, meaning the structural over-exposure from earlier in the quarter hasn't fully aged out. The fresh Father's Day and Summer Batch creative will help expand the eligible auction surface even against the same core audiences.</div>
+        </div>
+        
+        <div class="problem-card low">
+            <div class="problem-severity">low</div>
+            <div class="problem-title">Overall CVR -27.2% to 4.32%</div>
+            <div class="problem-detail">Composite of the Father's Day low-intent dilution (link clicks up, conversions flat) and the ATC-rate dip. Core-campaign CVR is healthy (Manual Bids 8.33%, Post Rebrand 2.90%); the account figure is dragged by Father's Day's 1.01% CVR.</div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 5: RECOMMENDATIONS (Obsidian) ===================== -->
+    <div class="section-dark" id="s5">
+        <div class="geo-accent" style="right:-60px;top:40px;width:300px;height:300px;"></div>
+        <div class="page-title">Section 05</div>
+        <div class="headline-highlight-dark"><h2>Recommended <span>Actions</span></h2></div>
+        <div class="section-intro-dark">4 offensive (scale wins) and 6 defensive (fix problems). The pivotal call is a Father's Day checkpoint at ~June 16-17: give the seasonal launches time to mature but cut the £80/day Cold/Warm campaign if blended Father's Day ROAS stays under 1.5x. Beyond that: pause the genuinely-dead aged creatives (Ad 257/208/Seasonal cohort), resume the stalled Summer Batch 1 test, promote the durable Ad 258 into Manual Bids, and brief the next Social Proof variant before Ad 258 hits its cliff. Hold the working core budgets.</div>
+
+        <div class="sub-header">Scale Wins (Offensive)</div>
+
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">medium</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">CREATIVE TEST</div>
+                <div class="rec-title">Resume the Summer Batch 1 creative test — route test budget back once Father's Day settles</div>
+                <div class="rec-detail">The 10-ad refresh (273-282) stalled this week with no delivery. <strong>The account's only proven heroes (Ad 258, 205) are 98-218 days old</strong> — the creative bank needs a validated next generation. Once Father's Day pressure eases (post-June 21), give Summer Batch 1 ad sets enough budget to generate 7-14 days of real conversion data.</div>
+                <div class="rec-impact">If 2-3 Summer Batch creatives validate at 2.5x+, they replace the aging hero cohort and unlock durable Manual Bids scale. The single highest-leverage move for Q3 stability.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">medium</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">CREATIVE SCALE</div>
+                <div class="rec-title">Promote Ad 258 (sustained 2.81x, 13 purchases) into Manual Bids</div>
+                <div class="rec-detail">Ad 258 is no longer a one-week peak — it has held above 2.5x for two consecutive weeks and is the account's most reliable format. <strong>It is still confined to Post Rebrand Evergreen.</strong> Test it in Manual Bids ad sets to diversify that campaign's creative concentration while Summer Batch validates.</div>
+                <div class="rec-impact">Lifts Manual Bids creative quality immediately with a proven asset; hedges against the Summer Batch test taking time to validate.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">medium</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">CREATIVE PRODUCTION</div>
+                <div class="rec-title">Brief the next Social Proof / Testimonial variant now — the format is aging into its cliff</div>
+                <div class="rec-detail">Ad 257 is dead and Ad 258 is at 98d, inside the 85-92d fatigue window this family has shown twice. <strong>Format is proven (Ad 257 baseline 3.32x, Ad 258 peak 4.53x and now durable 2.81x)</strong>. Fresh customer quotes, same testimonial structure. Get the replacement in market before Ad 258 turns.</div>
+                <div class="rec-impact">Protects the account's most dependable hero format from a gap. Replacing Ad 258 before it fatigues avoids the kind of ROAS air-pocket Ad 257's collapse created.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority low">low</div>
+            <div class="rec-body">
+                <div class="rec-type offensive">BUDGET PREFERENCE</div>
+                <div class="rec-title">If Father's Day continues, favour the Manual Bids variant (2.78x) over the Cold/Warm CBO (0.13x)</div>
+                <div class="rec-detail">Three Father's Day executions launched; <strong>the Manual Bids variant was the only one that worked (2.78x in a brief run) — and it is currently paused</strong>. The £80/day Cold/Warm CBO at 0.13x is the weakest. If the manager wants to stay in the Father's Day season, shift weight toward the proven-structure Manual Bids execution.</div>
+                <div class="rec-impact">Reallocating Father's Day spend toward the 2.78x execution could turn the season from a drag into a contributor without abandoning the seasonal play.</div>
+            </div>
+        </div>
+        
+
+        <div class="sub-header">Fix Problems (Defensive)</div>
+
+        
+        <div class="rec-card">
+            <div class="rec-priority high">high</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">CHECKPOINT</div>
+                <div class="rec-title">Set a hard Father's Day checkpoint at ~June 16-17 — cut Cold/Warm first if blended FD ROAS < 1.5x</div>
+                <div class="rec-detail">Give the launches a few more days for attribution maturity and the approach to the June 21 peak. But <strong>set an explicit decision date</strong>: by ~June 16-17, if blended Father's Day ROAS is still under 1.5x, cut the £80/day Cold/Warm campaign first (biggest spend, weakest top-funnel signal). Don't let an underperforming seasonal launch quietly run two full weeks below target.</div>
+                <div class="rec-impact">Caps the downside of the seasonal experiment. At £80/day, four extra days at 0.13x is ~£320 of near-total loss avoided if the checkpoint triggers.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority high">high</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">PAUSE AD</div>
+                <div class="rec-title">Pause Ad 257 (Social Proof Testimonial, 98d) — fully dead, 2nd week of this rec</div>
+                <div class="rec-detail"><strong>0 purchases, ROAS 0, CTR 0.59%, 98 days.</strong> Persistently broken across two weeks (unlike Ad 258, which rebounded). It is consuming a creative slot and muddying Meta's optimization signal in Post Rebrand. Pause and replace with the briefed Social Proof variant.</div>
+                <div class="rec-impact">Frees the slot and cleans the optimization signal. Negligible spend recovered (£8) but removes a dead asset from rotation.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">medium</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">SELECTIVE PAUSE</div>
+                <div class="rec-title">Pause genuinely-dead aged creatives: Ad 208 (197d), video Seasonal Ads 261/264/259/260 (97d)</div>
+                <div class="rec-detail">These are now true deaths, not rebounds: <strong>Ad 208 reversed 6.82x → 0 with 6 → 0 purchases; the video Seasonal cohort is at 0 purchases across multiple weeks</strong>. Distinct from Ad 205/194, which still convert and stay. Surgical pause by per-ad ROAS, consistent with the lesson that cohort pauses overrotate in this account.</div>
+                <div class="rec-impact">Cleans rotation and consolidates slots for the Father's Day / Summer Batch refreshes. Small spend freed (~£20/wk).</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority medium">medium</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">MONITOR</div>
+                <div class="rec-title">Watch the LP → ATC leak — confirm it is isolated to Father's Day traffic</div>
+                <div class="rec-detail">ATC rate fell to 36.4% this week. The drop is concentrated in Father's Day Cold/Warm (25.7% ATC rate). <strong>If next week the core campaigns' ATC rates hold</strong> (Post Rebrand 31.7%, Manual Bids 51.8%), the leak is a Father's Day audience-quality issue that resolves with the season. If it bleeds into core, run a Shopify product-page cross-check.</div>
+                <div class="rec-impact">Avoids a false-alarm investigation while catching a genuine site-side issue if one emerges. Distinguishes audience-quality noise from real friction.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority low">low</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">HOLD BUDGET</div>
+                <div class="rec-title">Hold Post Rebrand Evergreen at £50/day — it is working</div>
+                <div class="rec-detail">ROAS improved to 2.56x on the held budget. <strong>No change needed.</strong> The campaign is carrying the account on efficient high-intent spend. Re-evaluate scale only once a validated new creative (Summer Batch or Social Proof variant) can support more budget.</div>
+                <div class="rec-impact">Preserves the most efficient core campaign. Avoids scaling into the same creative bank that is aging.</div>
+            </div>
+        </div>
+        
+        <div class="rec-card">
+            <div class="rec-priority low">low</div>
+            <div class="rec-body">
+                <div class="rec-type defensive">HOLD BUDGET</div>
+                <div class="rec-title">Don't scale Manual Bids until Father's Day settles and Summer Batch validates</div>
+                <div class="rec-detail">Frequency cleared to 2.13 so there is audience headroom, but <strong>the constraint is creative supply, not budget</strong>. Scaling now would push aging creatives harder. Hold the current cap; resume scale once Summer Batch 1 gets delivery and proves out.</div>
+                <div class="rec-impact">Keeps frequency headroom intact and avoids re-saturating with stale creative. Sets up a clean scale once new creative validates.</div>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 6: EXACT CHANGES (Carbon) ===================== -->
+    <div class="section-light" id="s6">
+        <div class="page-title">Section 06</div>
+        <div class="headline-highlight"><h2>Exact Change Recommendations</h2></div>
+        <div class="section-intro-light">Specific, actionable changes ready to implement in Meta Ads Manager.</div>
+
+        
+        <div class="sub-header">Ads to Pause</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Name</th>
+                    <th>Ad Set</th>
+                    <th class="ctr">CTR (7d)</th>
+                    <th class="ctr">Frequency</th>
+                    <th class="ctr">Fatigue Status</th>
+                    <th class="ctr">Spend (7d)</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Ad 257 | Image | All Products | Social Proof | Testimonial</strong></td>
+                    <td>Post Rebrand Evergreen</td>
+                    <td class="num ctr">0.59%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued (98d, 0 purch, ROAS 0)</span></td>
+                    <td class="num ctr">£8</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 208 | Image | Static | merino bed sock stack</strong></td>
+                    <td>Post Rebrand Evergreen</td>
+                    <td class="num ctr">1.36%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued (197d, 6→0 purch, ROAS -100%)</span></td>
+                    <td class="num ctr">£5</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 261 | Video | All Products | Seasonal | Studio Lifestyle</strong></td>
+                    <td>Post Rebrand Evergreen</td>
+                    <td class="num ctr">2.57%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued (97d, 1→0 purch, ROAS -100%)</span></td>
+                    <td class="num ctr">£5</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 264 | Video | All Products | Seasonal | Studio Lifestyle</strong></td>
+                    <td>Post Rebrand Evergreen</td>
+                    <td class="num ctr">0.93%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued (97d, CTR -59%, 0 purch)</span></td>
+                    <td class="num ctr">£5</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 259 | Video | All Products | Seasonal | Studio Lifestyle</strong></td>
+                    <td>Post Rebrand Evergreen</td>
+                    <td class="num ctr">2.11%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued (97d, 0 purch)</span></td>
+                    <td class="num ctr">£3</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 260 | Video | All Products | Seasonal | Studio Lifestyle</strong></td>
+                    <td>Post Rebrand Evergreen</td>
+                    <td class="num ctr">0.00%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued (97d, 0 purch)</span></td>
+                    <td class="num ctr">£2</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 251 | Image | All Products | Everyday Luxury | Studio</strong></td>
+                    <td>Post Rebrand Evergreen</td>
+                    <td class="num ctr">1.54%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued (98d, 0 purch)</span></td>
+                    <td class="num ctr">£4</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 192 | Image | Static | Alpaca socks Treacle brown</strong></td>
+                    <td>Post Rebrand Evergreen</td>
+                    <td class="num ctr">0.44%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued (197d, CTR -45%, 0 purch)</span></td>
+                    <td class="num ctr">£3</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+
+        
+        <div class="sub-header">Budget Adjustments</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Entity</th>
+                    <th class="ctr">Level</th>
+                    <th class="ctr">Current Budget</th>
+                    <th class="ctr">Recommended Budget</th>
+                    <th>Reason</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Father's Day | Cold/Warm</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£80/day</td>
+                    <td class="num ctr">HOLD to checkpoint, then CUT if FD ROAS < 1.5x</td>
+                    <td>Launched 2026-06-11 at 0.13x ROAS with link CTR 0.57% (weakest top-funnel signal). Biggest new spend and biggest drag. Give until ~June 16-17 for attribution maturity, then cut if blended Father's Day ROAS stays under 1.5x.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Father's Day | Retention</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£20/day</td>
+                    <td class="num ctr">HOLD to checkpoint</td>
+                    <td>0.66x on £42, 1 purchase. Small budget so lower urgency, but a retention audience should convert faster than this. Reassess at the same Father's Day checkpoint.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Father's Day | Manual Bids variant</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">Paused (£17 in brief run)</td>
+                    <td class="num ctr">Prefer over Cold/Warm if staying in season</td>
+                    <td>Only Father's Day execution that worked (2.78x). If the manager wants to keep a Father's Day presence, favour this proven-structure variant over the 0.13x Cold/Warm CBO.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Manual Bids</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£200/day cap (~£38/day delivered)</td>
+                    <td class="num ctr">Hold cap; resume Summer Batch test budget here</td>
+                    <td>Cooled to 2.38x and delivered -18% as budget shifted to Father's Day. Frequency cleared to 2.13 — audience headroom exists, but creative supply is the constraint. Route Summer Batch 1 test budget here once Father's Day settles.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Post Rebrand Evergreen</strong></td>
+                    <td class="ctr"><span class="tag tag-campaign">Campaign</span></td>
+                    <td class="num ctr">£50/day</td>
+                    <td class="num ctr">£50/day (HOLD)</td>
+                    <td>Improved to 2.56x on the held budget. Working — no change. Re-evaluate scale only once a validated new creative can support it.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+        <div class="sub-header">Audience Changes</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Set</th>
+                    <th>Current Targeting</th>
+                    <th>Recommended Change</th>
+                    <th>Reason</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Father's Day | New Customer (Cold/Warm)</strong></td>
+                    <td>Broad cold prospecting, link CTR 0.57%, ATC rate 25.7%</td>
+                    <td>Tighten audience or refresh hook; shift weight to the 2.78x Manual Bids FD variant</td>
+                    <td>Low-intent traffic is the root of the account ATC-rate dip. The cold Father's Day prospecting audience is not matching the creative. The Manual Bids FD structure converted far better (2.78x).</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Manual Bids — Summer Batch 1 ad sets</strong></td>
+                    <td>Broad - Excludes Purchasers 31+ Days, freq 2.13 (headroom)</td>
+                    <td>Give Summer Batch creatives real delivery budget once Father's Day settles</td>
+                    <td>Frequency cleared and reach grew +39% — the audience can absorb more, but the new creatives never got the budget to validate. This is the path to a refreshed hero bank.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+
+        
+        <div class="sub-header">Creative Refresh Priorities</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Set / Campaign</th>
+                    <th>Current Top Creative</th>
+                    <th class="ctr">Days Running</th>
+                    <th class="ctr">Urgency</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Post Rebrand Evergreen</strong></td>
+                    <td>Ad 257 (Social Proof Testimonial, 98d) — fully dead</td>
+                    <td class="num ctr">98</td>
+                    <td class="ctr"><span class="tag tag-red">High</span></td>
+                    <td>Pause now (2nd week). Ad 258 (same family) at 98d is approaching its cliff — brief the next Social Proof variant immediately to avoid a format gap.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Manual Bids</strong></td>
+                    <td>Summer Batch 1 (Ads 273-282) — launched 06-04, under-delivered</td>
+                    <td class="num ctr">9</td>
+                    <td class="ctr"><span class="tag tag-red">High</span></td>
+                    <td>Test stalled — give real budget once Father's Day settles. The account's only proven heroes are 98-218 days old; validating 2-3 of these is the top creative priority.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Father's Day campaigns</strong></td>
+                    <td>Father's Day 2026 Studio (Ads 283-305) — new, unproven</td>
+                    <td class="num ctr">2</td>
+                    <td class="ctr"><span class="tag tag-amber">Medium</span></td>
+                    <td>Fresh creative, but the Cold/Warm audience execution is underperforming. Monitor through the June 21 peak; the creative may work better paired with the Manual Bids structure.</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Post Rebrand + Manual Bids</strong></td>
+                    <td>Aged static survivors Ad 205 (218d), Ad 194 (219d)</td>
+                    <td class="num ctr">218</td>
+                    <td class="ctr"><span class="tag tag-amber">Low</span></td>
+                    <td>KEEP — still converting (10 and 3 purchases). Do not pause on age/CTR. Pause only Ad 208/192 and the video Seasonal cohort, which are at zero purchases.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SECTION 7: CREATIVE & FUNNEL DEEP DIVE (Obsidian) ===================== -->
+    <div class="section-dark" id="s7">
+        <div class="geo-accent" style="right:-80px;bottom:-80px;width:380px;height:380px;"></div>
+        <div class="page-title">Section 07</div>
+        <div class="headline-highlight-dark"><h2>Creative &amp; Funnel <span>Deep Dive</span></h2></div>
+        <div class="section-intro-dark">Ad-level creative performance with fatigue detection and full-funnel conversion analysis.</div>
+
+        <!-- Creative Performance -->
+        <div class="sub-header">Creative Performance</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Ad Name</th>
+                    <th>Ad Set</th>
+                    <th class="ctr">CTR (7d)</th>
+                    <th class="ctr">CTR (Prev)</th>
+                    <th class="ctr">Frequency</th>
+                    <th class="ctr">Days Running</th>
+                    <th class="ctr">Status</th>
+                    <th class="ctr">Spend</th>
+                    <th class="ctr">ROAS</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Ad 258 | Image | All Products | Social Proof | Testimonial | No Offer | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">2.39%</td>
+                    <td class="num ctr">2.02%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">98</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£286</td>
+                    <td class="num ctr">2.81x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 205 | Image | Static | various socks | various socks in a grid with a stack of merino socks in the top right corner with PR text overlay | none | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">0.53%</td>
+                    <td class="num ctr">0.58%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">218</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£145</td>
+                    <td class="num ctr">2.54x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 294 | Video | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Merino Set Animated</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.49%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£52</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 278 | Image | All Products | Summer Batch 1 | Studio with Text Overlay | No Offer | Merino 1</strong></td>
+                    <td>Evergreen | Manual Bids</td>
+                    <td class="num ctr">0.63%</td>
+                    <td class="num ctr">2.18%</td>
+                    <td class="num ctr">2.13</td>
+                    <td class="num ctr">7</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£35</td>
+                    <td class="num ctr">1.51x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 256 | Image | All Products | Elevate Basics | Studio Lifestyle | No Offer | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">1.56%</td>
+                    <td class="num ctr">1.71%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">98</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£28</td>
+                    <td class="num ctr">3.18x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 293 | Video | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Gift Set Animated</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">1.25%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£28</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 194 | Image | Static | alpaca bed socks | legs with red alpaca ribbed bed socks with PR text overlay | none | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">1.27%</td>
+                    <td class="num ctr">1.14%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">219</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£17</td>
+                    <td class="num ctr">3.14x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 283 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Father's Day Hero 1</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.85%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£17</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 305 | Video | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Gift Set Animated</strong></td>
+                    <td>CS | Sales | Hot | Retention | Father's Day</td>
+                    <td class="num ctr">1.03%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">2.00</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£16</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 292 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Reach Every Day Bamboo</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">1.24%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£14</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 178 | Image | Static | All Products | two people in loafers and socks, Harper’s Bazaar quote “One of the Best of British” + PP logo | none | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">1.60%</td>
+                    <td class="num ctr">0.84%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">197</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£14</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 268 | Video | All Products | Everyday Luxury | Studio Lifestyle | No Offer | OG</strong></td>
+                    <td>Evergreen | Manual Bids</td>
+                    <td class="num ctr">1.34%</td>
+                    <td class="num ctr">0.00%</td>
+                    <td class="num ctr">2.13</td>
+                    <td class="num ctr">47</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£14</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 290 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Thoughtful Gifting 2</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.54%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£13</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 284 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Father's Day Hero 2</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.84%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£12</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 257 | Image | All Products | Social Proof | Testimonial | No Offer | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">0.59%</td>
+                    <td class="num ctr">0.72%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">98</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£8</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 191 | Image | Static | Merino Socks | Correct Grey merino socks with gold shoes with PR text overlay | none | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">1.25%</td>
+                    <td class="num ctr">0.88%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">197</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£7</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 291 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Thoughtful Gifting 3</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.22%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£7</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 286 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Gift Luxury 2</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">1.08%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£7</td>
+                    <td class="num ctr">3.11x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 285 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Gift Luxury 1</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.78%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£6</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 288 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Gift Luxury 4</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.61%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£5</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 264 | Video | All Products | Seasonal | Studio Lifestyle | No Offer | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">0.93%</td>
+                    <td class="num ctr">2.25%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">97</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£5</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 193 | Image | Static | alpaca bed socks | legs with 4 colours of ribbed alpaca bed socks with PR text overlay | none | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">0.62%</td>
+                    <td class="num ctr">0.63%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">197</td>
+                    <td class="ctr"><span class="tag tag-amber">Warning</span></td>
+                    <td class="num ctr">£5</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 208 | Image | Static | merino bed sock | stack of merino bed socks with logo overlay | none | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">1.36%</td>
+                    <td class="num ctr">0.93%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">197</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£5</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 261 | Video | All Products | Seasonal | Studio Lifestyle | No Offer | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">2.57%</td>
+                    <td class="num ctr">1.60%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">97</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£5</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 302 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Thoughtful Gifting 2</strong></td>
+                    <td>CS | Sales | Hot | Retention | Father's Day</td>
+                    <td class="num ctr">0.23%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">2.00</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£4</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 287 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Gift Luxury 3</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.63%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£4</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 295 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Father's Day Hero 1</strong></td>
+                    <td>CS | Sales | Hot | Retention | Father's Day</td>
+                    <td class="num ctr">1.49%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">2.00</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£4</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 251 | Image | All Products | Everyday Luxury | Studio Lifestyle | No Offer | OG</strong></td>
+                    <td>Post Rebrand | Evergreen</td>
+                    <td class="num ctr">1.54%</td>
+                    <td class="num ctr">2.78%</td>
+                    <td class="num ctr">1.44</td>
+                    <td class="num ctr">98</td>
+                    <td class="ctr"><span class="tag tag-red">Fatigued</span></td>
+                    <td class="num ctr">£4</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 285 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Gift Luxury 1</strong></td>
+                    <td>Purchases | Father's Day 2026</td>
+                    <td class="num ctr">0.46%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">1.72</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£3</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Ad 300 | Image | All Products | Father's Day 2026 | Studio with Text Overlay | No Offer | Gift Luxury 4</strong></td>
+                    <td>CS | Sales | Hot | Retention | Father's Day</td>
+                    <td class="num ctr">0.40%</td>
+                    <td class="num ctr">N/A</td>
+                    <td class="num ctr">2.00</td>
+                    <td class="num ctr">0</td>
+                    <td class="ctr"><span class="tag tag-green">Healthy</span></td>
+                    <td class="num ctr">£3</td>
+                    <td class="num ctr">0.00x</td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <!-- Funnel Breakdown -->
+        <div class="sub-header">Funnel Breakdown</div>
+        <table class="qt-table">
+            <thead>
+                <tr>
+                    <th>Level</th>
+                    <th class="ctr">Impressions</th>
+                    <th class="ctr">Link Clicks</th>
+                    <th class="ctr">Link CTR</th>
+                    <th class="ctr">LP Views</th>
+                    <th class="ctr">LP View Rate</th>
+                    <th class="ctr">ATCs</th>
+                    <th class="ctr">ATC Rate</th>
+                    <th class="ctr">Purchases</th>
+                    <th class="ctr">Purchase Rate</th>
+                    <th class="ctr">Overall CVR</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><strong>Account</strong></td>
+                    <td class="num ctr">96,715</td>
+                    <td class="num ctr">834</td>
+                    <td class="num ctr">0.86% <span class="funnel-up">▲</span></td>
+                    <td class="num ctr">684</td>
+                    <td class="num ctr">82.0% <span class="funnel-down">▼</span></td>
+                    <td class="num ctr">249</td>
+                    <td class="num ctr">36.4% <span class="funnel-down">▼</span></td>
+                    <td class="num ctr">36</td>
+                    <td class="num ctr">14.5% <span class="funnel-up">▲</span></td>
+                    <td class="num ctr">4.32% <span class="funnel-down">▼</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Post Rebrand | Evergreen</strong></td>
+                    <td class="num ctr">26,303</td>
+                    <td class="num ctr">482</td>
+                    <td class="num ctr">1.83% <span class="funnel-up">▲</span></td>
+                    <td class="num ctr">429</td>
+                    <td class="num ctr">89.0% <span class="funnel-down">▼</span></td>
+                    <td class="num ctr">136</td>
+                    <td class="num ctr">31.7% <span class="funnel-down">▼</span></td>
+                    <td class="num ctr">14</td>
+                    <td class="num ctr">10.3% <span class="funnel-down">▼</span></td>
+                    <td class="num ctr">2.90% <span class="funnel-down">▼</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Evergreen | Manual Bids</strong></td>
+                    <td class="num ctr">47,148</td>
+                    <td class="num ctr">228</td>
+                    <td class="num ctr">0.48% <span class="funnel-down">▼</span></td>
+                    <td class="num ctr">168</td>
+                    <td class="num ctr">73.7% <span class="funnel-down">▼</span></td>
+                    <td class="num ctr">87</td>
+                    <td class="num ctr">51.8% <span class="funnel-down">▼</span></td>
+                    <td class="num ctr">19</td>
+                    <td class="num ctr">21.8% <span class="funnel-up">▲</span></td>
+                    <td class="num ctr">8.33% <span class="funnel-up">▲</span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Purchases | Father's Day 2026</strong></td>
+                    <td class="num ctr">17,333</td>
+                    <td class="num ctr">99</td>
+                    <td class="num ctr">0.57% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">70</td>
+                    <td class="num ctr">70.7% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">18</td>
+                    <td class="num ctr">25.7% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">5.6% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">1.01% <span class="funnel-flat"></span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>CS | Sales | Hot | Retention | Father's Day</strong></td>
+                    <td class="num ctr">3,538</td>
+                    <td class="num ctr">19</td>
+                    <td class="num ctr">0.54% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">12</td>
+                    <td class="num ctr">63.2% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">2</td>
+                    <td class="num ctr">16.7% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">50.0% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">5.26% <span class="funnel-flat"></span></td>
+                </tr>
+                
+                <tr>
+                    <td><strong>Father's Day 2026 | Manual Bids</strong></td>
+                    <td class="num ctr">2,393</td>
+                    <td class="num ctr">6</td>
+                    <td class="num ctr">0.25% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">5</td>
+                    <td class="num ctr">83.3% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">6</td>
+                    <td class="num ctr">120.0% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">1</td>
+                    <td class="num ctr">16.7% <span class="funnel-flat"></span></td>
+                    <td class="num ctr">16.67% <span class="funnel-flat"></span></td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <div class="footer">
+        <div>Generated by <span class="azure-mark">Kova Commerce</span> -- Weekly Meta Ads Optimizer -- 1-day view, 7-day click</div>
+        <div>Pairs Socks -- 2026-06-13</div>
+    </div>
+
+</body>
+</html>
