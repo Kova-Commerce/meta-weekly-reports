@@ -1,71 +1,277 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Kova Commerce — Meta Ads Weekly Reports</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>Kova Commerce — Meta Ads Decision Cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --obsidian:#131316; --carbon:#1A1A1F; --graphite:#262630;
-    --text:#F4F4F6; --text-secondary:#9A9AA6;
-    --azure:#0E86F5; --cyan:#22D3EE; --emerald:#34D399;
-  }
+  :root{--obsidian:#131316;--carbon:#1A1A1F;--graphite:#262630;--text:#F4F4F6;--text-secondary:#9A9AA6;--azure:#0E86F5;--cyan:#22D3EE;--emerald:#34D399;}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    background:var(--obsidian); color:var(--text);
-    font-family:'Montserrat',-apple-system,BlinkMacSystemFont,sans-serif;
-    min-height:100vh; padding:64px 24px; line-height:1.5;
-  }
-  .wrap{max-width:760px;margin:0 auto}
-  .badge{
-    display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.18em;
-    text-transform:uppercase; color:var(--cyan); margin-bottom:18px;
-  }
-  h1{
-    font-size:2.4rem; font-weight:800; letter-spacing:-.01em; margin-bottom:10px;
-    background:linear-gradient(90deg,var(--azure),var(--cyan));
-    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
-  }
-  .sub{color:var(--text-secondary); font-size:.95rem; font-weight:500; margin-bottom:40px}
-  .grid{display:flex; flex-direction:column; gap:16px}
-  a.card{
-    display:flex; align-items:center; justify-content:space-between;
-    background:var(--carbon); border:1px solid var(--graphite); border-radius:14px;
-    padding:22px 26px; text-decoration:none; color:var(--text);
-    transition:border-color .18s ease, transform .18s ease;
-  }
-  a.card:hover{border-color:var(--azure); transform:translateY(-2px)}
-  .card .name{font-size:1.15rem; font-weight:700}
-  .card .meta{font-size:.78rem; color:var(--text-secondary); font-weight:500; margin-top:4px}
-  .card .arrow{font-size:1.4rem; color:var(--cyan); font-weight:700}
-  footer{margin-top:48px; color:var(--text-secondary); font-size:.75rem; font-weight:500}
+  body{background:var(--obsidian);color:var(--text);font-family:'Montserrat',-apple-system,sans-serif;padding:56px 20px 80px;line-height:1.45}
+  .wrap{max-width:880px;margin:0 auto}
+  .badge{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:14px}
+  h1{font-size:2.2rem;font-weight:800;letter-spacing:-.01em;margin-bottom:8px;background:linear-gradient(90deg,var(--azure),var(--cyan));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .sub{color:var(--text-secondary);font-size:.92rem;font-weight:500;margin-bottom:36px}
+  .card{background:var(--carbon);border:1px solid var(--graphite);border-radius:16px;padding:26px 28px;margin-bottom:22px}
+  .card-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px}
+  .card-head h2{font-size:1.35rem;font-weight:800}
+  .report-link{color:var(--cyan);text-decoration:none;font-size:.82rem;font-weight:700;white-space:nowrap}
+  .report-link:hover{color:var(--azure)}
+  .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:22px}
+  @media(max-width:680px){.kpis{grid-template-columns:repeat(3,1fr)}}
+  .kpi{background:var(--obsidian);border:1px solid var(--graphite);border-radius:10px;padding:12px 10px;text-align:center}
+  .k-label{font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:5px}
+  .k-value{font-size:1.02rem;font-weight:800;margin-bottom:3px}
+  .d{font-size:.7rem;font-weight:700}
+  .d-good{color:var(--emerald)}.d-bad{color:var(--text-secondary)}.d-neutral{color:var(--text-secondary)}
+  h3{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--graphite)}
+  .actions{list-style:none}
+  .action{display:flex;align-items:flex-start;gap:9px;padding:9px 0;border-bottom:1px solid rgba(38,38,48,.55);font-size:.9rem}
+  .action:last-child{border-bottom:none}
+  .chk{color:var(--text-secondary);font-size:1rem;line-height:1.25}
+  .pill{font-size:.6rem;font-weight:800;letter-spacing:.05em;padding:3px 7px;border-radius:5px;white-space:nowrap;margin-top:1px}
+  .p-high{background:rgba(14,134,245,.18);color:var(--azure)}
+  .p-med{background:rgba(34,211,238,.14);color:var(--cyan)}
+  .p-low{background:rgba(154,154,166,.14);color:var(--text-secondary)}
+  .type{font-size:.6rem;font-weight:700;letter-spacing:.05em;color:var(--text-secondary);margin-top:3px;white-space:nowrap}
+  .atext{flex:1}
+  .more{margin-top:12px;font-size:.78rem;color:var(--text-secondary);font-weight:500}
+  footer{margin-top:40px;color:var(--text-secondary);font-size:.72rem;font-weight:500;text-align:center}
   footer .dot{color:var(--emerald)}
-</style>
-</head>
-<body>
-  <div class="wrap">
-    <span class="badge">Kova Commerce</span>
-    <h1>Meta Ads Weekly Reports</h1>
-    <p class="sub">Week ending 13 June 2026 &middot; Meta Ads weekly optimizer output</p>
-    <div class="grid">
-      <a class="card" href="pott-candles/2026-06-13.html">
-        <div><div class="name">Pott Candles</div><div class="meta">Meta ads weekly &middot; 2026-06-13</div></div>
-        <span class="arrow">&rarr;</span>
-      </a>
-      <a class="card" href="pairs-socks/2026-06-13.html">
-        <div><div class="name">Pairs Socks</div><div class="meta">Meta ads weekly &middot; 2026-06-13</div></div>
-        <span class="arrow">&rarr;</span>
-      </a>
-      <a class="card" href="hyde-and-hare/2026-06-13.html">
-        <div><div class="name">Hyde &amp; Hare</div><div class="meta">Meta ads weekly &middot; 2026-06-13</div></div>
-        <span class="arrow">&rarr;</span>
-      </a>
+</style></head><body><div class="wrap">
+  <span class="badge">Kova Commerce</span>
+  <h1>Meta Ads — 7-Day Decision Cards</h1>
+  <p class="sub">Week ending 2026-06-13 · WoW KPIs + ranked actions · open a full report only when you need the detail</p>
+  
+  <section class="card">
+    <div class="card-head">
+      <h2>Pott Candles</h2>
+      <a class="report-link" href="pott-candles/2026-06-13.html">Full report →</a>
     </div>
-    <footer><span class="dot">&#9679;</span> Private link &mdash; not indexed. Kova Commerce.</footer>
-  </div>
-</body>
-</html>
+    <div class="kpis">
+      <div class="kpi">
+        <div class="k-label">Spend</div>
+        <div class="k-value">£6,401</div>
+        <span class="d d-neutral">▲ 6%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">Revenue</div>
+        <div class="k-value">£13,077</div>
+        <span class="d d-bad">▼ 16%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">ROAS</div>
+        <div class="k-value">2.04x</div>
+        <span class="d d-bad">▼ 21%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">CPA</div>
+        <div class="k-value">£36.16</div>
+        <span class="d d-bad">▲ 26%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">Purchases</div>
+        <div class="k-value">177</div>
+        <span class="d d-bad">▼ 16%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">CPMr</div>
+        <div class="k-value">£48.98</div>
+        <span class="d d-good">▼ 11%</span>
+      </div></div>
+    <h3>Do this week — top actions</h3>
+    <ul class="actions">
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-high">HIGH</span>
+        <span class="type">OFFENSIVE</span>
+        <span class="atext">HOLD Cook Candles at £175/day — do NOT revert (recovered to 2.55x; reverting would repeat last week's mistaken revert rec)</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-high">HIGH</span>
+        <span class="type">OFFENSIVE</span>
+        <span class="atext">Refresh the Starter Pack creative bank — produce 3-4 new scent-specific angles to feed NCE Test + Testing 17/4</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-high">HIGH</span>
+        <span class="type">DEFENSIVE</span>
+        <span class="atext">Pause Ad 344 + Ad 358 in NCE Test, then cut budget £225 → £150/day</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-high">HIGH</span>
+        <span class="type">DEFENSIVE</span>
+        <span class="atext">Clean up Testing 17/4: pause Ad 388/382/387/420 + refresh audience or cut £60 → £30/day</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">OFFENSIVE</span>
+        <span class="atext">HOLD Tomato Vine at £144/day this week — let it stabilize after launch normalization + the +20% scale</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">OFFENSIVE</span>
+        <span class="atext">Build 2-3 more Tomato Vine creatives to extend the bank from 4 to 6-7</span>
+      </li></ul>
+    <div class="more">+ 8 more in full report</div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Pairs Socks</h2>
+      <a class="report-link" href="pairs-socks/2026-06-13.html">Full report →</a>
+    </div>
+    <div class="kpis">
+      <div class="kpi">
+        <div class="k-label">Spend</div>
+        <div class="k-value">£842</div>
+        <span class="d d-neutral">▲ 26%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">Revenue</div>
+        <div class="k-value">£1,624</div>
+        <span class="d d-bad">▼ 4%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">ROAS</div>
+        <div class="k-value">1.93x</div>
+        <span class="d d-bad">▼ 24%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">CPA</div>
+        <div class="k-value">£23.40</div>
+        <span class="d d-bad">▲ 40%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">Purchases</div>
+        <div class="k-value">36</div>
+        <span class="d d-bad">▼ 10%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">CPMr</div>
+        <div class="k-value">£17.92</div>
+        <span class="d d-good">▼ 25%</span>
+      </div></div>
+    <h3>Do this week — top actions</h3>
+    <ul class="actions">
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-high">HIGH</span>
+        <span class="type">CHECKPOINT</span>
+        <span class="atext">Set a hard Father's Day checkpoint at ~June 16-17 — cut Cold/Warm first if blended FD ROAS &lt; 1.5x</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-high">HIGH</span>
+        <span class="type">PAUSE AD</span>
+        <span class="atext">Pause Ad 257 (Social Proof Testimonial, 98d) — fully dead, 2nd week of this rec</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">CREATIVE TEST</span>
+        <span class="atext">Resume the Summer Batch 1 creative test — route test budget back once Father's Day settles</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">CREATIVE SCALE</span>
+        <span class="atext">Promote Ad 258 (sustained 2.81x, 13 purchases) into Manual Bids</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">CREATIVE PRODUCTION</span>
+        <span class="atext">Brief the next Social Proof / Testimonial variant now — the format is aging into its cliff</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">SELECTIVE PAUSE</span>
+        <span class="atext">Pause genuinely-dead aged creatives: Ad 208 (197d), video Seasonal Ads 261/264/259/260 (97d)</span>
+      </li></ul>
+    <div class="more">+ 4 more in full report</div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Hyde &amp; Hare</h2>
+      <a class="report-link" href="hyde-and-hare/2026-06-13.html">Full report →</a>
+    </div>
+    <div class="kpis">
+      <div class="kpi">
+        <div class="k-label">Spend</div>
+        <div class="k-value">£1,406</div>
+        <span class="d d-neutral">▲ 13%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">Revenue</div>
+        <div class="k-value">£7,434</div>
+        <span class="d d-good">▲ 9%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">ROAS</div>
+        <div class="k-value">5.29x</div>
+        <span class="d d-bad">▼ 3%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">CPA</div>
+        <div class="k-value">£31.95</div>
+        <span class="d d-good">▼ 8%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">Purchases</div>
+        <div class="k-value">44</div>
+        <span class="d d-good">▲ 22%</span>
+      </div>
+      <div class="kpi">
+        <div class="k-label">CPMr</div>
+        <div class="k-value">£39.76</div>
+        <span class="d d-good">▼ 6%</span>
+      </div></div>
+    <h3>Do this week — top actions</h3>
+    <ul class="actions">
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-high">HIGH</span>
+        <span class="type">DEFENSIVE</span>
+        <span class="atext">Reduce / hold GWP Cushion budget</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">OFFENSIVE</span>
+        <span class="atext">Scale Evergreen modestly</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">OFFENSIVE</span>
+        <span class="atext">Lean into Testing 11/3</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">DEFENSIVE</span>
+        <span class="atext">Investigate DPA Remarketing delivery</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">DEFENSIVE</span>
+        <span class="atext">Diagnose the ATC-rate leak</span>
+      </li>
+      <li class="action">
+        <span class="chk">☐</span>
+        <span class="pill p-med">MEDIUM</span>
+        <span class="type">DEFENSIVE</span>
+        <span class="atext">Refresh Ad 221’s creative line</span>
+      </li></ul>
+    <div class="more">+ 3 more in full report</div>
+  </section>
+  <footer><span class="dot">●</span> Private link — not indexed. Generated 2026-06-13. Kova Commerce.</footer>
+</div></body></html>
